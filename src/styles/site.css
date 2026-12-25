@@ -27,7 +27,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { overflow-y: scroll; scroll-behavior: smooth; }
+html { overflow-y: scroll; scroll-behavior: auto; }
 html, body { margin: 0; padding: 0; background: var(--ft-canvas); color: var(--ft-ink); font-family: var(--ft-font-body); font-size: 14.5px; line-height: 1.55; overflow-x: clip; }
 h1, h2, h3, h4 { margin: 0; font-family: var(--ft-font-display); font-style: normal; letter-spacing: -0.025em; line-height: 1.18; text-wrap: balance; overflow-wrap: anywhere; min-width: 0; }
 a { color: var(--ft-cobalt); text-decoration: none; }
