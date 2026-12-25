@@ -27,6 +27,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
+html { overflow-y: scroll; scroll-behavior: smooth; }
 html, body { margin: 0; padding: 0; background: var(--ft-canvas); color: var(--ft-ink); font-family: var(--ft-font-body); font-size: 14.5px; line-height: 1.55; overflow-x: clip; }
 h1, h2, h3, h4 { margin: 0; font-family: var(--ft-font-display); font-style: normal; letter-spacing: -0.025em; line-height: 1.18; text-wrap: balance; overflow-wrap: anywhere; min-width: 0; }
 a { color: var(--ft-cobalt); text-decoration: none; }
@@ -45,7 +46,7 @@ img { display: block; max-width: 100%; }
 .ft-nav a:hover { background: var(--ft-soft); color: var(--ft-ink); text-decoration: none; }
 .ft-nav a.is-active { background: var(--ft-cobalt-soft); color: var(--ft-cobalt); font-weight: 600; }
 .ft-header-actions { display: flex; align-items: center; gap: 10px; }
-.ft-locale-select { height: 34px; border: 1px solid var(--ft-border-strong); border-radius: 6px; padding: 0 8px; background: var(--ft-surface); color: var(--ft-ink); font-size: 13px; max-width: 150px; }
+.ft-locale-select { height: 34px; border: 1px solid var(--ft-border-strong); border-radius: 6px; padding: 0 30px 0 10px; background: var(--ft-surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%234b5563' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 9px center; color: var(--ft-ink); font-size: 13px; max-width: 156px; appearance: none; -webkit-appearance: none; cursor: pointer; }
 
 /* Buttons */
 .ft-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 36px; padding: 0 14px; border-radius: 7px; font-size: 13.5px; font-weight: 600; border: 1px solid transparent; cursor: pointer; white-space: nowrap; flex-shrink: 0; transition: background 0.14s ease, border-color 0.14s ease; }
@@ -80,6 +81,7 @@ img { display: block; max-width: 100%; }
 .ft-field { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .ft-field-label { font-size: 12px; font-weight: 600; color: var(--ft-ink-muted); }
 .ft-input, .ft-select, .ft-textarea { width: 100%; height: 34px; border: 1px solid var(--ft-border-strong); border-radius: 6px; padding: 0 9px; background: var(--ft-surface); color: var(--ft-ink); font-family: inherit; font-size: 13.5px; }
+.ft-select { appearance: none; -webkit-appearance: none; padding-right: 30px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%234b5563' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 9px center; cursor: pointer; }
 .ft-textarea { height: auto; min-height: 110px; padding: 10px; resize: vertical; }
 .ft-input:focus-visible, .ft-select:focus-visible, .ft-textarea:focus-visible { outline: 2px solid var(--ft-cobalt); outline-offset: 1px; }
 .ft-cycle-seg { display: grid; grid-template-columns: 1fr 1fr; border: 1px solid var(--ft-border-strong); border-radius: 7px; overflow: hidden; }

@@ -12,7 +12,7 @@ const zh: Messages = {
   navSubmit: "提交",
   navAccount: "账户",
   badgeCount: "已核验 {count} 款设计、白板与流程图平台 · 2026 美元报价",
-  heroTitle: "按真实团队席位对比设计、白板与流程图工具。",
+  heroTitle: "按真实席位对比设计、白板与流程图定价。",
   heroSubtitle: "集中核验界面原型、协作白板、架构流程图、线框图与设计系统软件的公开报价与开源许可。",
   catAll: "全部平台",
   catUiDesign: "界面设计",
