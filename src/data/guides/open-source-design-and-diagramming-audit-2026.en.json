@@ -1,0 +1,515 @@
+{
+  "slug": "open-source-design-and-diagramming-audit-2026",
+  "title": "Open-Source Design & Diagramming SPDX Audit (2026)",
+  "subtitle": "Complete 2026 audit of all 19 active clean-SPDX repositories (636,598 combined GitHub stars, 0 archived) in the FrameTrogon catalog, plus the 5 excluded NOASSERTION or archived repositories.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational pricing & SPDX reference only. NOT legal or license counsel, accessibility compliance certification, intellectual-property clearance, or structural engineering sign-off. Legal teams must review upstream LICENSE files, notices, and transitive dependencies before commercial distribution or internal deployment.",
+  "sections": [
+    {
+      "heading": "1. Audit Scope & Verified Totals (2026-12-25)",
+      "paragraphs": [
+        "Across 166 tracked platforms in FrameTrogon, 41 entries carry modeled pricing or clean-SPDX open-source classification (10 commercial, 12 freemium, and 19 active clean-SPDX open-source repositories), while 125 platforms require custom vendor quotes.",
+        "This audit documents 24 probed GitHub repositories as of 2026-12-25: 19 active, non-archived clean-SPDX repositories included in the FrameTrogon OSS tier totaling 636,598 combined GitHub stars, and 5 excluded NOASSERTION or archived repositories listed strictly for review transparency."
+      ],
+      "bullets": [
+        "Included OSS tier: 19 repositories, 636,598 combined GitHub stars, 0 archived repositories.",
+        "Recent maintenance check: Every single one of the 19 included repositories records a GitHub push between 2026-11-03 and 2026-12-25.",
+        "Excluded audit entries: 5 probed repositories flagged NOASSERTION or archived=True (tldraw/tldraw, konvajs/konva, bpmn-io/bpmn-js, inkscape/inkscape, and graphviz/graphviz).",
+        "Scope reminder: Clean SPDX metadata assists initial shortlisting; it never replaces legal counsel review of full repository license text or third-party assets."
+      ]
+    },
+    {
+      "heading": "2. SPDX License Distribution (19 Active Repositories)",
+      "paragraphs": [
+        "More than half of the active clean-SPDX catalog (10 of 19 repositories, accounting for 470,442 stars) uses the permissive MIT license. Another 3 repositories use Apache-2.0, while copyleft terms appear across MPL-2.0 (3), GPL-3.0 (2), and LGPL-3.0 (1).",
+        "Buyers should match license type to deployment model: internal authoring tools typically create fewer distribution triggers than embedding source libraries into commercial SaaS or desktop software."
+      ],
+      "table": {
+        "headers": [
+          "SPDX Identifier",
+          "Active Repositories",
+          "Combined GitHub Stars",
+          "General License Category",
+          "Repositories Included"
+        ],
+        "rows": [
+          [
+            "MIT",
+            "10",
+            "470,442",
+            "Permissive",
+            "excalidraw/excalidraw, storybookjs/storybook, mermaid-js/mermaid, mingrammer/diagrams, xyflow/xyflow, fabricjs/fabric.js, plait-board/drawnix, markmap/markmap, yuzutech/kroki, tokens-studio/figma-plugin"
+          ],
+          [
+            "MPL-2.0",
+            "3",
+            "95,469",
+            "File-level weak copyleft",
+            "penpot/penpot, d2lang/d2, clientIO/joint"
+          ],
+          [
+            "Apache-2.0",
+            "3",
+            "43,359",
+            "Permissive (with patent clause)",
+            "GraphiteEditor/Graphite, jgraph/drawio, style-dictionary/style-dictionary"
+          ],
+          [
+            "GPL-3.0",
+            "2",
+            "13,838",
+            "Strong copyleft",
+            "KDE/krita, KlausSchaefers/quant-ux"
+          ],
+          [
+            "LGPL-3.0",
+            "1",
+            "13,490",
+            "Library copyleft",
+            "plantuml/plantuml"
+          ],
+          [
+            "Total (0 archived)",
+            "19",
+            "636,598",
+            "All clean-SPDX active",
+            "19 active non-archived repositories verified 2026-12-25"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "3. Full Catalog: 19 Active Clean-SPDX Repositories",
+      "paragraphs": [
+        "The table below lists all 19 clean-SPDX active repositories verbatim from the 2026-12-25 audit snapshot, sorted from highest to lowest GitHub star count. Combined stars sum exactly to 636,598 with zero archived entries."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Catalog Slug",
+          "Category",
+          "SPDX License",
+          "GitHub Stars",
+          "Last Pushed",
+          "Status"
+        ],
+        "rows": [
+          [
+            "excalidraw/excalidraw",
+            "excalidraw-oss",
+            "whiteboarding",
+            "MIT",
+            "138,041",
+            "2026-12-23",
+            "active"
+          ],
+          [
+            "storybookjs/storybook",
+            "storybook-oss",
+            "design-systems",
+            "MIT",
+            "92,094",
+            "2026-12-24",
+            "active"
+          ],
+          [
+            "mermaid-js/mermaid",
+            "mermaid-oss",
+            "diagramming",
+            "MIT",
+            "91,636",
+            "2026-12-25",
+            "active"
+          ],
+          [
+            "penpot/penpot",
+            "penpot-oss",
+            "ui-design",
+            "MPL-2.0",
+            "63,752",
+            "2026-12-25",
+            "active"
+          ],
+          [
+            "mingrammer/diagrams",
+            "diagrams-oss",
+            "diagramming",
+            "MIT",
+            "42,867",
+            "2026-12-20",
+            "active"
+          ],
+          [
+            "xyflow/xyflow",
+            "xyflow-oss",
+            "diagramming",
+            "MIT",
+            "39,491",
+            "2026-12-23",
+            "active"
+          ],
+          [
+            "fabricjs/fabric.js",
+            "fabricjs-oss",
+            "whiteboarding",
+            "MIT",
+            "31,603",
+            "2026-12-23",
+            "active"
+          ],
+          [
+            "GraphiteEditor/Graphite",
+            "graphite-oss",
+            "ui-design",
+            "Apache-2.0",
+            "28,370",
+            "2026-12-25",
+            "active"
+          ],
+          [
+            "d2lang/d2",
+            "d2-oss",
+            "diagramming",
+            "MPL-2.0",
+            "26,307",
+            "2026-12-25",
+            "active"
+          ],
+          [
+            "plait-board/drawnix",
+            "drawnix-oss",
+            "whiteboarding",
+            "MIT",
+            "15,195",
+            "2026-12-09",
+            "active"
+          ],
+          [
+            "plantuml/plantuml",
+            "plantuml-oss",
+            "diagramming",
+            "LGPL-3.0",
+            "13,490",
+            "2026-12-23",
+            "active"
+          ],
+          [
+            "markmap/markmap",
+            "markmap-oss",
+            "diagramming",
+            "MIT",
+            "13,430",
+            "2026-12-25",
+            "active"
+          ],
+          [
+            "KDE/krita",
+            "krita-oss",
+            "ui-design",
+            "GPL-3.0",
+            "11,051",
+            "2026-12-24",
+            "active"
+          ],
+          [
+            "jgraph/drawio",
+            "drawio-oss",
+            "diagramming",
+            "Apache-2.0",
+            "10,032",
+            "2026-12-23",
+            "active"
+          ],
+          [
+            "clientIO/joint",
+            "jointjs-oss",
+            "wireframing",
+            "MPL-2.0",
+            "5,410",
+            "2026-12-22",
+            "active"
+          ],
+          [
+            "style-dictionary/style-dictionary",
+            "style-dictionary-oss",
+            "design-systems",
+            "Apache-2.0",
+            "4,957",
+            "2026-12-16",
+            "active"
+          ],
+          [
+            "yuzutech/kroki",
+            "kroki-oss",
+            "diagramming",
+            "MIT",
+            "4,445",
+            "2026-12-22",
+            "active"
+          ],
+          [
+            "KlausSchaefers/quant-ux",
+            "quant-ux-oss",
+            "ui-design",
+            "GPL-3.0",
+            "2,787",
+            "2026-11-03",
+            "active"
+          ],
+          [
+            "tokens-studio/figma-plugin",
+            "tokens-studio-oss",
+            "design-systems",
+            "MIT",
+            "1,640",
+            "2026-12-24",
+            "active"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. Category Breakdown & Verified Paid Comparisons",
+      "paragraphs": [
+        "Diagramming holds the largest share of clean-SPDX open-source supply (8 of 39 cataloged platforms), followed by ui-design (4 of 33), whiteboarding (3 of 32), design-systems (3 of 31), and wireframing (1 of 31).",
+        "Procurement teams often benchmark each OSS project directly against verified commercial or freemium equivalents to decide whether self-hosting overhead justifies avoiding subscription fees."
+      ],
+      "table": {
+        "headers": [
+          "Category",
+          "Total Cataloged",
+          "Clean-SPDX Active OSS",
+          "Verified Commercial / Freemium Reference Rates (Annual USD)"
+        ],
+        "rows": [
+          [
+            "diagramming",
+            "39",
+            "8",
+            "Gliffy $3.8/user/mo; Cacoo $6/user/mo; MindMeister $6/mo; Mermaid Chart $10/mo; IcePanel $40/editor/mo"
+          ],
+          [
+            "ui-design",
+            "33",
+            "4",
+            "Framer $10/mo; Sketch $12/editor/mo; UXPin $13/mo; Figma Pro Full $16/mo (Dev $12/mo); Justinmind $19/mo"
+          ],
+          [
+            "whiteboarding",
+            "32",
+            "3",
+            "Excalidraw+ $6/user/mo; Conceptboard $6/user/mo; Miro $8/member/mo; Mural $9.99/member/mo; Whimsical $10/editor/mo"
+          ],
+          [
+            "design-systems",
+            "31",
+            "3",
+            "Zeplin Advanced $12/seat/mo (Basic $13.75/mo flat); zeroheight $49/mo; Chromatic $179/mo; Supernova $199/mo"
+          ],
+          [
+            "wireframing",
+            "31",
+            "1",
+            "Octopus.do $7/mo ($84/yr); FlowMapp $8.25/mo; Uizard Pro $12/creator/mo (Business $39/creator/mo)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "5. Excluded Repositories: 5 NOASSERTION / Archived Entries",
+      "paragraphs": [
+        "Five additional repositories were probed during the 2026-12-25 audit and intentionally excluded from the FrameTrogon clean-SPDX OSS tier. Four returned GitHub SPDX status NOASSERTION while remaining unarchived, and one (graphviz/graphviz) returned both NOASSERTION and archived=True.",
+        "Exclusion does not declare a project unsafe, unmaintained, or commercially forbidden. It strictly records that automated SPDX checks could not verify one clean standard identifier or flagged an archived repository, requiring manual legal and maintenance review before use."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Probed SPDX",
+          "GitHub Stars",
+          "Last Pushed",
+          "Archived Flag",
+          "Reason Excluded from OSS Tier"
+        ],
+        "rows": [
+          [
+            "tldraw/tldraw",
+            "NOASSERTION",
+            "51,956",
+            "2026-12-23",
+            "archived=False",
+            "Ambiguous or custom license detection (NOASSERTION); manual legal review required"
+          ],
+          [
+            "konvajs/konva",
+            "NOASSERTION",
+            "15,516",
+            "2026-12-25",
+            "archived=False",
+            "Ambiguous or custom license detection (NOASSERTION); manual legal review required"
+          ],
+          [
+            "bpmn-io/bpmn-js",
+            "NOASSERTION",
+            "9,796",
+            "2026-12-23",
+            "archived=False",
+            "Ambiguous or custom license detection (NOASSERTION); manual legal review required"
+          ],
+          [
+            "inkscape/inkscape",
+            "NOASSERTION",
+            "4,232",
+            "2022-03-03",
+            "archived=False",
+            "NOASSERTION plus older mirror push date (2022-03-03); verify upstream repository directly"
+          ],
+          [
+            "graphviz/graphviz",
+            "NOASSERTION",
+            "5",
+            "n/a",
+            "archived=True",
+            "Archived GitHub repository (archived=True) with NOASSERTION and n/a push date"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "6. Due-Diligence Checklist Before Self-Hosting OSS",
+      "paragraphs": [
+        "Even for MIT or Apache-2.0 repositories with high star counts and active 2026 pushes, complete these five checks before deploying across a commercial organization."
+      ],
+      "bullets": [
+        "Read the upstream LICENSE and NOTICE files: Confirm whether icons, fonts, sample assets, or optional plugins carry separate terms from the core repository SPDX tag.",
+        "Check dependency licenses: Generate a software bill of materials covering npm, Go, Java, Python, or Rust dependencies pulled into self-hosted builds.",
+        "Match copyleft obligations to product delivery: Route MPL-2.0 (penpot/penpot, d2lang/d2, clientIO/joint), LGPL-3.0 (plantuml/plantuml), and GPL-3.0 (KDE/krita, KlausSchaefers/quant-ux) through legal counsel if modifying code or bundling inside distributed software.",
+        "Budget operational engineering time: Compare server hosting, SSO configuration, backups, and patch upgrades against low-cost managed tiers such as Excalidraw+ ($6/user/mo annual) or Mermaid Chart ($10/mo).",
+        "Confirm official upstream sources: For excluded entries such as inkscape/inkscape (pushed 2022-03-03) and graphviz/graphviz (archived=True on GitHub), verify active official hosting outside the probed GitHub mirror before drawing maintenance conclusions."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why does FrameTrogon report exactly 636,598 combined stars?",
+      "a": "636,598 is the exact sum of GitHub star counts across the 19 active, non-archived clean-SPDX repositories verified on 2026-12-25. Stars from the 5 excluded NOASSERTION or archived repositories are intentionally left out of this total."
+    },
+    {
+      "q": "Why were tldraw/tldraw, konvajs/konva, bpmn-io/bpmn-js, inkscape/inkscape, and graphviz/graphviz excluded?",
+      "a": "Automated GitHub SPDX checks returned NOASSERTION for all five probed repositories, and graphviz/graphviz additionally returned archived=True with push date n/a. inkscape/inkscape also showed an older GitHub push date of 2022-03-03. They are mentioned for audit completeness only and require manual legal review before commercial use."
+    },
+    {
+      "q": "Which active clean-SPDX repositories were pushed most recently?",
+      "a": "Five active repositories recorded pushes on 2026-12-25: mermaid-js/mermaid, penpot/penpot, GraphiteEditor/Graphite, d2lang/d2, and markmap/markmap. Three more pushed on 2026-12-24 (storybookjs/storybook, KDE/krita, and tokens-studio/figma-plugin). Even the oldest active push in the set (KlausSchaefers/quant-ux) dates to 2026-11-03."
+    },
+    {
+      "q": "How does MIT or Apache-2.0 differ from MPL-2.0, LGPL-3.0, and GPL-3.0 for procurement?",
+      "a": "MIT (10 repos, 470,442 stars) and Apache-2.0 (3 repos, 43,359 stars) are permissive licenses widely accepted for commercial embedding subject to notice requirements. MPL-2.0 (3 repos, 95,469 stars), LGPL-3.0 (1 repo, 13,490 stars), and GPL-3.0 (2 repos, 13,838 stars) carry copyleft terms ranging from file-level to strong copyleft; consult legal counsel for your specific distribution scenario."
+    },
+    {
+      "q": "Does clean SPDX status guarantee IP clearance or accessibility compliance?",
+      "a": "No. This audit is informational pricing and SPDX metadata reference only. It is NOT legal advice, intellectual-property clearance, accessibility compliance certification, or structural engineering sign-off."
+    }
+  ],
+  "sources": [
+    {
+      "label": "excalidraw/excalidraw (MIT)",
+      "url": "https://github.com/excalidraw/excalidraw"
+    },
+    {
+      "label": "storybookjs/storybook (MIT)",
+      "url": "https://github.com/storybookjs/storybook"
+    },
+    {
+      "label": "mermaid-js/mermaid (MIT)",
+      "url": "https://github.com/mermaid-js/mermaid"
+    },
+    {
+      "label": "penpot/penpot (MPL-2.0)",
+      "url": "https://github.com/penpot/penpot"
+    },
+    {
+      "label": "mingrammer/diagrams (MIT)",
+      "url": "https://github.com/mingrammer/diagrams"
+    },
+    {
+      "label": "xyflow/xyflow (MIT)",
+      "url": "https://github.com/xyflow/xyflow"
+    },
+    {
+      "label": "fabricjs/fabric.js (MIT)",
+      "url": "https://github.com/fabricjs/fabric.js"
+    },
+    {
+      "label": "GraphiteEditor/Graphite (Apache-2.0)",
+      "url": "https://github.com/GraphiteEditor/Graphite"
+    },
+    {
+      "label": "d2lang/d2 (MPL-2.0)",
+      "url": "https://github.com/d2lang/d2"
+    },
+    {
+      "label": "plait-board/drawnix (MIT)",
+      "url": "https://github.com/plait-board/drawnix"
+    },
+    {
+      "label": "plantuml/plantuml (LGPL-3.0)",
+      "url": "https://github.com/plantuml/plantuml"
+    },
+    {
+      "label": "markmap/markmap (MIT)",
+      "url": "https://github.com/markmap/markmap"
+    },
+    {
+      "label": "KDE/krita (GPL-3.0)",
+      "url": "https://github.com/KDE/krita"
+    },
+    {
+      "label": "jgraph/drawio (Apache-2.0)",
+      "url": "https://github.com/jgraph/drawio"
+    },
+    {
+      "label": "clientIO/joint (MPL-2.0)",
+      "url": "https://github.com/clientIO/joint"
+    },
+    {
+      "label": "style-dictionary/style-dictionary (Apache-2.0)",
+      "url": "https://github.com/style-dictionary/style-dictionary"
+    },
+    {
+      "label": "yuzutech/kroki (MIT)",
+      "url": "https://github.com/yuzutech/kroki"
+    },
+    {
+      "label": "KlausSchaefers/quant-ux (GPL-3.0)",
+      "url": "https://github.com/KlausSchaefers/quant-ux"
+    },
+    {
+      "label": "tokens-studio/figma-plugin (MIT)",
+      "url": "https://github.com/tokens-studio/figma-plugin"
+    },
+    {
+      "label": "tldraw/tldraw (Excluded: NOASSERTION)",
+      "url": "https://github.com/tldraw/tldraw"
+    },
+    {
+      "label": "konvajs/konva (Excluded: NOASSERTION)",
+      "url": "https://github.com/konvajs/konva"
+    },
+    {
+      "label": "bpmn-io/bpmn-js (Excluded: NOASSERTION)",
+      "url": "https://github.com/bpmn-io/bpmn-js"
+    },
+    {
+      "label": "inkscape/inkscape (Excluded: NOASSERTION)",
+      "url": "https://github.com/inkscape/inkscape"
+    },
+    {
+      "label": "graphviz/graphviz (Excluded: NOASSERTION, archived=True)",
+      "url": "https://github.com/graphviz/graphviz"
+    },
+    {
+      "label": "SPDX License List Reference",
+      "url": "https://spdx.org/licenses/"
+    }
+  ]
+}

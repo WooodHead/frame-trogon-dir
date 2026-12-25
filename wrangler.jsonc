@@ -1,0 +1,42 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "frame-trogon-dir",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "observability": { "enabled": true },
+  "assets": { "directory": "dist/client", "binding": "ASSETS" },
+  "env": {
+    "dev": {
+      "name": "frame-trogon-dir-dev",
+      "routes": [{ "pattern": "frametrogon-dev.windseed.app/*", "zone_name": "windseed.app" }],
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "0d3b417a936d607b8da6873563015f68"
+      },
+      "d1_databases": [{
+        "binding": "DB",
+        "database_name": "frame-trogon-dir-db-dev",
+        "database_id": "3c96e3be-b0d5-469f-a204-73a2df02dd78"
+      }],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app-dev" }]
+    },
+    "prod": {
+      "name": "frame-trogon-dir",
+      "routes": [{ "pattern": "frametrogon.windseed.app/*", "zone_name": "windseed.app" }],
+      "triggers": { "crons": ["23 19 * * *"] },
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "0d3b417a936d607b8da6873563015f68"
+      },
+      "d1_databases": [{
+        "binding": "DB",
+        "database_name": "frame-trogon-dir-db",
+        "database_id": "cfffbfbc-600a-43cc-bc13-6e2274d49d2b"
+      }],
+      "services": [{ "binding": "WINDSEED_AUTH", "service": "windseed-app" }]
+    }
+  }
+}

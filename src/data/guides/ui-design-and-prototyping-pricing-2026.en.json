@@ -1,0 +1,382 @@
+{
+  "slug": "ui-design-and-prototyping-pricing-2026",
+  "title": "UI Design and Prototyping Pricing Guide (2026)",
+  "subtitle": "Verified 2026 USD rate cards, worked seat budgets for 1, 4, 10, and 25 editors, flat-tier nuances, and clean-SPDX open-source alternatives.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational pricing & SPDX reference only. NOT accessibility compliance certification, intellectual-property clearance, or structural engineering sign-off.",
+  "sections": [
+    {
+      "heading": "Catalog Scope and Verified 2026 Rate Cards",
+      "paragraphs": [
+        "FrameTrogon tracks 166 design, whiteboarding, diagramming, wireframing, and design-system platforms as of 2026-12-25. Across the full directory, 41 platforms carry modeled pricing or clean-SPDX open-source records (10 commercial, 12 freemium, and 19 active clean-SPDX OSS repositories), while 125 platforms require vendor quotes.",
+        "Within the ui-design category (33 platforms), five commercial and freemium tools publish clear 2026 USD rate cards: Figma, Sketch, Framer, UXPin, and Justinmind. The table below records verified starting prices, billing models, published tier details, and official vendor pricing pages."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Tier Type",
+          "Billing Model",
+          "Entry Annual / Monthly",
+          "Verified Published Tiers (USD)",
+          "Pricing Page"
+        ],
+        "rows": [
+          [
+            "Figma",
+            "freemium",
+            "per_designer",
+            "$16/mo annual / $20/mo monthly",
+            "Starter $0; Pro Full $16/mo annual (Dev seat $12/mo); Org Full $55/mo (Dev $25); Ent Full $90/mo",
+            "https://www.figma.com/pricing/"
+          ],
+          [
+            "Sketch",
+            "commercial",
+            "per_designer",
+            "$12/mo annual / $12/mo monthly",
+            "Standard $12/editor/mo annual; Professional $24/editor/mo; Enterprise $44/editor/mo",
+            "https://www.sketch.com/pricing/"
+          ],
+          [
+            "Framer",
+            "freemium",
+            "flat_tier",
+            "$10/mo annual / $15/mo monthly",
+            "Free $0; Basic $10/mo annual; Pro $30/mo annual for custom sites and CMS",
+            "https://www.framer.com/pricing/"
+          ],
+          [
+            "UXPin",
+            "commercial",
+            "per_designer",
+            "$13/mo annual / $16/mo monthly",
+            "Code-backed UI prototyping; tiers from $13, $31, $46, $49/mo",
+            "https://www.uxpin.com/pricing"
+          ],
+          [
+            "Justinmind",
+            "commercial",
+            "per_designer",
+            "$19/mo annual / $29/mo monthly",
+            "Interactive web and mobile prototyping tiers at $19, $29, and $59/mo",
+            "https://www.justinmind.com/pricing"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Worked Seat-Cost Tables: 1, 4, 10, and 25 Editors",
+      "paragraphs": [
+        "Most UI design suites charge per editor or designer seat, so budgets scale linearly as headcount grows. The matrix below calculates monthly spend and annualized totals (12 × monthly rate) for 1, 4, 10, and 25 editors using FrameTrogon's verified 2026 USD tiers.",
+        "Values show annual-commitment pricing unless marked as monthly billing. Framer is modeled as a flat workspace/site tier rather than a per-editor multiplier; buyers should confirm additional editor or multi-site fees directly on Framer's pricing page."
+      ],
+      "table": {
+        "headers": [
+          "Platform & Tier",
+          "Unit Rate",
+          "1 Editor (/mo | /yr)",
+          "4 Editors (/mo | /yr)",
+          "10 Editors (/mo | /yr)",
+          "25 Editors (/mo | /yr)"
+        ],
+        "rows": [
+          [
+            "Figma Pro Full (annual)",
+            "$16/mo",
+            "$16 | $192",
+            "$64 | $768",
+            "$160 | $1,920",
+            "$400 | $4,800"
+          ],
+          [
+            "Figma Pro Full (monthly)",
+            "$20/mo",
+            "$20 | $240",
+            "$80 | $960",
+            "$200 | $2,400",
+            "$500 | $6,000"
+          ],
+          [
+            "Figma Org Full",
+            "$55/mo",
+            "$55 | $660",
+            "$220 | $2,640",
+            "$550 | $6,600",
+            "$1,375 | $16,500"
+          ],
+          [
+            "Figma Ent Full",
+            "$90/mo",
+            "$90 | $1,080",
+            "$360 | $4,320",
+            "$900 | $10,800",
+            "$2,250 | $27,000"
+          ],
+          [
+            "Sketch Standard",
+            "$12/mo",
+            "$12 | $144",
+            "$48 | $576",
+            "$120 | $1,440",
+            "$300 | $3,600"
+          ],
+          [
+            "Sketch Professional",
+            "$24/mo",
+            "$24 | $288",
+            "$96 | $1,152",
+            "$240 | $2,880",
+            "$600 | $7,200"
+          ],
+          [
+            "Sketch Enterprise",
+            "$44/mo",
+            "$44 | $528",
+            "$176 | $2,112",
+            "$440 | $5,280",
+            "$1,100 | $13,200"
+          ],
+          [
+            "Framer Basic (flat tier, annual)*",
+            "$10/mo flat",
+            "$10 | $120",
+            "$10 | $120*",
+            "$10 | $120*",
+            "$10 | $120*"
+          ],
+          [
+            "Framer Pro (flat tier, annual)*",
+            "$30/mo flat",
+            "$30 | $360",
+            "$30 | $360*",
+            "$30 | $360*",
+            "$30 | $360*"
+          ],
+          [
+            "UXPin Starter (annual)",
+            "$13/mo",
+            "$13 | $156",
+            "$52 | $624",
+            "$130 | $1,560",
+            "$325 | $3,900"
+          ],
+          [
+            "UXPin $31 tier",
+            "$31/mo",
+            "$31 | $372",
+            "$124 | $1,488",
+            "$310 | $3,720",
+            "$775 | $9,300"
+          ],
+          [
+            "UXPin $46 tier",
+            "$46/mo",
+            "$46 | $552",
+            "$184 | $2,208",
+            "$460 | $5,520",
+            "$1,150 | $13,800"
+          ],
+          [
+            "UXPin $49 tier",
+            "$49/mo",
+            "$49 | $588",
+            "$196 | $2,352",
+            "$490 | $5,880",
+            "$1,225 | $14,700"
+          ],
+          [
+            "Justinmind Standard (annual)",
+            "$19/mo",
+            "$19 | $228",
+            "$76 | $912",
+            "$190 | $2,280",
+            "$475 | $5,700"
+          ],
+          [
+            "Justinmind $29 tier",
+            "$29/mo",
+            "$29 | $348",
+            "$116 | $1,392",
+            "$290 | $3,480",
+            "$725 | $8,700"
+          ],
+          [
+            "Justinmind $59 tier",
+            "$59/mo",
+            "$59 | $708",
+            "$236 | $2,832",
+            "$590 | $7,080",
+            "$1,475 | $17,700"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Figma Full Seats vs Dev Seats in Mixed Product Teams",
+      "paragraphs": [
+        "At 25 Full editors, moving from Figma Pro ($16/mo annual) to Organization ($55/mo) raises annual Full-seat spend from $4,800 to $16,500—a 3.44× jump—and Enterprise ($90/mo) reaches $27,000/yr. Engineers who only need inspection and handoff tools do not require Full seats.",
+        "The table below isolates verified Dev seat costs across 1, 4, 10, and 25 seats, plus two mixed-team scenarios showing how Dev seats shape real product-team totals."
+      ],
+      "table": {
+        "headers": [
+          "Seat Type or Scenario",
+          "Unit Rate(s)",
+          "1 Seat / Small Team",
+          "4 Seats",
+          "10 Seats",
+          "25 Seats"
+        ],
+        "rows": [
+          [
+            "Figma Pro Dev Seat",
+            "$12/mo",
+            "$12/mo ($144/yr)",
+            "$48/mo ($576/yr)",
+            "$120/mo ($1,440/yr)",
+            "$300/mo ($3,600/yr)"
+          ],
+          [
+            "Figma Org Dev Seat",
+            "$25/mo",
+            "$25/mo ($300/yr)",
+            "$100/mo ($1,200/yr)",
+            "$250/mo ($3,000/yr)",
+            "$625/mo ($7,500/yr)"
+          ],
+          [
+            "Mixed: 4 Pro Full + 8 Pro Dev",
+            "$16 + $12/mo",
+            "$160/mo ($1,920/yr)",
+            "N/A",
+            "N/A",
+            "N/A"
+          ],
+          [
+            "Mixed: 10 Org Full + 25 Org Dev",
+            "$55 + $25/mo",
+            "$1,175/mo ($14,100/yr)",
+            "N/A",
+            "N/A",
+            "N/A"
+          ]
+        ]
+      },
+      "bullets": [
+        "Right-size seat types before renewal: keeping 25 engineers on Pro Dev seats ($300/mo) instead of Pro Full seats ($400/mo) cuts developer-side spend by $100/mo ($1,200/yr).",
+        "Audit Organization upgrades carefully: a mixed team of 10 Org Full designers and 25 Org Dev engineers totals $1,175/mo ($14,100/yr), compared with $160/mo ($1,920/yr) for 4 Pro Full + 8 Pro Dev seats.",
+        "Annual billing materially reduces entry cost: Figma Pro Full drops from $20/mo monthly to $16/mo annual (20% lower), Justinmind Standard drops from $29/mo monthly to $19/mo annual, and UXPin Starter drops from $16/mo monthly to $13/mo annual."
+      ]
+    },
+    {
+      "heading": "When Sketch, Framer, UXPin, or Justinmind Fit Better",
+      "paragraphs": [
+        "Total cost depends on workflow fit as well as unit price. Comparing entry tiers alone misses differences between visual UI editing, web publishing, code-backed components, and stateful prototyping."
+      ],
+      "bullets": [
+        "Sketch ($12, $24, $44/editor/mo): Lowest per-editor cost among the five verified commercial/freemium UI tools at Standard ($12/mo) and Enterprise ($44/mo—less than half of Figma Ent Full at $90/mo). Best suited when teams want predictable per-editor tiers without separate Dev-seat multipliers.",
+        "Framer (Free $0, Basic $10/mo annual or $15/mo monthly, Pro $30/mo annual): Priced as a flat tier focused on custom sites and CMS publishing rather than large multi-editor UI design teams. Verify site limits and additional editor fees directly with the vendor before scaling beyond a small publishing group.",
+        "UXPin ($13 annual / $16 monthly Starter; $31, $46, $49/mo): Built for code-backed UI prototyping. Its $13 entry tier undercuts Figma Pro Full ($16), while upper tiers ($31–$49/mo) remain below Figma Org Full ($55/mo) for teams prioritizing interactive component accuracy.",
+        "Justinmind ($19 annual / $29 monthly Standard; $29 and $59/mo): Targets interactive web and mobile prototyping. Monthly Standard ($29) carries a steep gap versus annual ($19), so teams committed for a year should select annual billing."
+      ]
+    },
+    {
+      "heading": "Clean-SPDX Active Open-Source Alternatives",
+      "paragraphs": [
+        "FrameTrogon's open-source tier includes 19 active repositories with verified clean SPDX licenses and 0 archived projects, totaling 636,598 combined GitHub stars as of 2026-12-25. Five additional probed repositories carrying NOASSERTION licenses or archived status are excluded from the OSS tier and tracked for audit context only.",
+        "Four active clean-SPDX repositories serve UI design, vector editing, illustration, and usability prototyping needs. License fees are $0, though organizations should budget for hosting, backups, upgrades, and internal license-review obligations."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "SPDX License",
+          "GitHub Stars",
+          "Last Push",
+          "Status",
+          "Primary Fit & Repository"
+        ],
+        "rows": [
+          [
+            "penpot/penpot",
+            "MPL-2.0",
+            "63,752",
+            "2026-12-25",
+            "active",
+            "Web-based UI design & prototyping (https://github.com/penpot/penpot)"
+          ],
+          [
+            "GraphiteEditor/Graphite",
+            "Apache-2.0",
+            "28,370",
+            "2026-12-25",
+            "active",
+            "Procedural vector/graphics editor (https://github.com/GraphiteEditor/Graphite)"
+          ],
+          [
+            "KDE/krita",
+            "GPL-3.0",
+            "11,051",
+            "2026-12-24",
+            "active",
+            "Digital painting & raster art (https://github.com/KDE/krita)"
+          ],
+          [
+            "KlausSchaefers/quant-ux",
+            "GPL-3.0",
+            "2,787",
+            "2026-11-03",
+            "active",
+            "UX prototyping & usability testing (https://github.com/KlausSchaefers/quant-ux)"
+          ]
+        ]
+      },
+      "bullets": [
+        "Permissive vs copyleft licenses: Apache-2.0 (GraphiteEditor/Graphite) imposes minimal redistribution restrictions; MPL-2.0 (penpot/penpot) applies file-level copyleft on modified source files; GPL-3.0 (KDE/krita, KlausSchaefers/quant-ux) applies strong copyleft if modified software is distributed.",
+        "Self-hosting trade-off: at 25 editors, Figma Org Full totals $16,500/yr and Figma Ent Full totals $27,000/yr. A self-hosted penpot/penpot deployment eliminates per-seat licensing while shifting infrastructure, SSO, and upgrade maintenance onto internal engineering."
+      ]
+    },
+    {
+      "heading": "Procurement Checklist Before Renewal",
+      "bullets": [
+        "Separate active creators from read-only stakeholders and engineers before estimating seat counts, especially when mixing Figma Full and Dev seats.",
+        "Compare annual vs monthly billing terms: Sketch Standard shows $12/mo on both cadences, whereas Figma Pro ($16 vs $20), Framer Basic ($10 vs $15), UXPin Starter ($13 vs $16), and Justinmind Standard ($19 vs $29) reward annual commitments.",
+        "Confirm flat-tier limits in writing: Framer's $10/mo Basic and $30/mo Pro tiers reflect site/workspace plans in verified pricing data; verify extra editor and CMS add-ons before purchasing for a 10–25 person team.",
+        "Account for unpriced quote vendors: 125 of 166 platforms in FrameTrogon require custom sales quotes, so collect written order forms covering renewal caps and seat true-ups.",
+        "Review SPDX license metadata with legal counsel before embedding open-source code inside commercial products; this guide does not constitute intellectual-property clearance."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How much does Figma cost for 10 or 25 editors in 2026?",
+      "a": "On annual billing, 10 Figma Pro Full seats cost $160/mo ($1,920/yr), 10 Org Full seats cost $550/mo ($6,600/yr), and 10 Ent Full seats cost $900/mo ($10,800/yr). For 25 Full seats, totals reach $400/mo ($4,800/yr) on Pro, $1,375/mo ($16,500/yr) on Org, and $2,250/mo ($27,000/yr) on Enterprise. Dev seats cost $12/mo on Pro and $25/mo on Org."
+    },
+    {
+      "q": "Why does Framer not multiply by 10 or 25 editors in the budget table?",
+      "a": "FrameTrogon models Framer as a flat_tier workspace/site plan (Free $0, Basic $10/mo annual or $15/mo monthly, Pro $30/mo annual for custom sites and CMS). Check Framer's current pricing page to verify whether extra collaborator seats or additional sites add incremental fees."
+    },
+    {
+      "q": "Which commercial UI tool has the lowest per-editor entry price?",
+      "a": "Sketch Standard is lowest at $12/editor/mo (both annual and monthly), followed by UXPin Starter at $13/mo annual ($16 monthly), Figma Pro Full at $16/mo annual ($20 monthly), and Justinmind Standard at $19/mo annual ($29 monthly)."
+    },
+    {
+      "q": "What is the most active clean-SPDX open-source alternative to Figma?",
+      "a": "penpot/penpot leads the UI design open-source options in FrameTrogon with 63,752 GitHub stars, an MPL-2.0 license, and active updates pushed on 2026-12-25. Teams seeking vector graphics can review GraphiteEditor/Graphite (Apache-2.0, 28,370 stars), and teams focused on usability prototyping can review KlausSchaefers/quant-ux (GPL-3.0, 2,787 stars)."
+    },
+    {
+      "q": "Does this guide replace legal, accessibility, or engineering sign-off?",
+      "a": "No. All pricing, tier, and SPDX figures are informational references verified on 2026-12-25. They do not constitute accessibility compliance certification, intellectual-property clearance, or structural engineering sign-off."
+    }
+  ],
+  "sources": [
+    { "label": "FrameTrogon Directory", "url": "https://frametrogon.windseed.app" },
+    { "label": "Figma Pricing", "url": "https://www.figma.com/pricing/" },
+    { "label": "Sketch Pricing", "url": "https://www.sketch.com/pricing/" },
+    { "label": "Framer Pricing", "url": "https://www.framer.com/pricing/" },
+    { "label": "UXPin Pricing", "url": "https://www.uxpin.com/pricing" },
+    { "label": "Justinmind Pricing", "url": "https://www.justinmind.com/pricing" },
+    { "label": "penpot/penpot (GitHub)", "url": "https://github.com/penpot/penpot" },
+    { "label": "GraphiteEditor/Graphite (GitHub)", "url": "https://github.com/GraphiteEditor/Graphite" },
+    { "label": "KDE/krita (GitHub)", "url": "https://github.com/KDE/krita" },
+    { "label": "KlausSchaefers/quant-ux (GitHub)", "url": "https://github.com/KlausSchaefers/quant-ux" }
+  ]
+}

@@ -1,0 +1,1986 @@
+{
+  "verifiedDate": "2026-12-25",
+  "items": [
+    {
+      "slug": "figma",
+      "name": "Figma",
+      "cat": "ui-design",
+      "model": "freemium",
+      "desc": "Collaborative UI design, prototyping, and Dev Mode.",
+      "url": "https://www.figma.com",
+      "pricingUrl": "https://www.figma.com/pricing/",
+      "rate": {
+        "unit": "per_designer",
+        "planName": "Professional Full",
+        "annualMonthly": 16,
+        "monthlyRate": 20,
+        "note": "Starter $0; Pro Full $16/mo annual (Dev seat $12/mo); Org Full $55/mo (Dev $25); Ent Full $90/mo",
+        "sourceUrl": "https://www.figma.com/pricing/",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "framer",
+      "name": "Framer",
+      "cat": "ui-design",
+      "model": "freemium",
+      "desc": "Interactive site builder with visual design canvas.",
+      "url": "https://www.framer.com",
+      "pricingUrl": "https://www.framer.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Basic",
+        "annualMonthly": 10,
+        "monthlyRate": 15,
+        "note": "Free $0; Basic $10/mo annual; Pro $30/mo annual for custom sites and CMS",
+        "sourceUrl": "https://www.framer.com/pricing/",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "justinmind",
+      "name": "Justinmind",
+      "cat": "ui-design",
+      "model": "commercial",
+      "desc": "Interactive web and mobile app prototyping tool.",
+      "url": "https://www.justinmind.com",
+      "pricingUrl": "https://www.justinmind.com/pricing",
+      "rate": {
+        "unit": "per_designer",
+        "planName": "Standard",
+        "annualMonthly": 19,
+        "monthlyRate": 29,
+        "note": "Interactive web and mobile prototyping tiers at $19, $29, and $59/mo",
+        "sourceUrl": "https://www.justinmind.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "sketch",
+      "name": "Sketch",
+      "cat": "ui-design",
+      "model": "commercial",
+      "desc": "Native macOS vector UI design and collaboration suite.",
+      "url": "https://www.sketch.com",
+      "pricingUrl": "https://www.sketch.com/pricing/",
+      "rate": {
+        "unit": "per_designer",
+        "planName": "Standard",
+        "annualMonthly": 12,
+        "monthlyRate": 12,
+        "note": "Standard $12/editor/mo annual; Professional $24/editor/mo; Enterprise $44/editor/mo",
+        "sourceUrl": "https://www.sketch.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uxpin",
+      "name": "UXPin",
+      "cat": "ui-design",
+      "model": "commercial",
+      "desc": "Code-backed UI prototyping and component design tool.",
+      "url": "https://www.uxpin.com",
+      "pricingUrl": "https://www.uxpin.com/pricing",
+      "rate": {
+        "unit": "per_designer",
+        "planName": "Starter",
+        "annualMonthly": 13,
+        "monthlyRate": 16,
+        "note": "Code-backed UI prototyping; tiers from $13, $31, $46, $49/mo",
+        "sourceUrl": "https://www.uxpin.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "graphite-oss",
+      "name": "Graphite",
+      "cat": "ui-design",
+      "model": "oss",
+      "desc": "Open-source procedural vector and raster graphics editor.",
+      "url": "https://graphite.rs",
+      "pricingUrl": "https://github.com/GraphiteEditor/Graphite",
+      "rate": null,
+      "oss": {
+        "repo": "GraphiteEditor/Graphite",
+        "license": "Apache-2.0",
+        "stars": 28370,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "krita-oss",
+      "name": "Krita",
+      "cat": "ui-design",
+      "model": "oss",
+      "desc": "Open-source digital painting and illustration studio.",
+      "url": "https://krita.org",
+      "pricingUrl": "https://github.com/KDE/krita",
+      "rate": null,
+      "oss": {
+        "repo": "KDE/krita",
+        "license": "GPL-3.0",
+        "stars": 11051,
+        "pushedAt": "2026-12-24",
+        "archived": false
+      }
+    },
+    {
+      "slug": "penpot-oss",
+      "name": "Penpot",
+      "cat": "ui-design",
+      "model": "oss",
+      "desc": "Open-source design and prototyping platform for teams.",
+      "url": "https://penpot.app",
+      "pricingUrl": "https://github.com/penpot/penpot",
+      "rate": null,
+      "oss": {
+        "repo": "penpot/penpot",
+        "license": "MPL-2.0",
+        "stars": 63752,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "quant-ux-oss",
+      "name": "Quant-UX",
+      "cat": "ui-design",
+      "model": "oss",
+      "desc": "Open-source UI prototyping and usability test tool.",
+      "url": "https://quant-ux.com",
+      "pricingUrl": "https://github.com/KlausSchaefers/quant-ux",
+      "rate": null,
+      "oss": {
+        "repo": "KlausSchaefers/quant-ux",
+        "license": "GPL-3.0",
+        "stars": 2787,
+        "pushedAt": "2026-11-03",
+        "archived": false
+      }
+    },
+    {
+      "slug": "affinity-designer",
+      "name": "Affinity Designer",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://affinity.serif.com",
+      "pricingUrl": "https://affinity.serif.com",
+      "rate": null
+    },
+    {
+      "slug": "axure",
+      "name": "Axure RP",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://www.axure.com",
+      "pricingUrl": "https://www.axure.com",
+      "rate": null
+    },
+    {
+      "slug": "banani",
+      "name": "Banani",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://www.banani.co",
+      "pricingUrl": "https://www.banani.co",
+      "rate": null
+    },
+    {
+      "slug": "bolt-ui",
+      "name": "Bolt",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://bolt.new",
+      "pricingUrl": "https://bolt.new",
+      "rate": null
+    },
+    {
+      "slug": "flinto",
+      "name": "Flinto",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://www.flinto.com",
+      "pricingUrl": "https://www.flinto.com",
+      "rate": null
+    },
+    {
+      "slug": "flutterflow-ui",
+      "name": "FlutterFlow",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://www.flutterflow.io",
+      "pricingUrl": "https://www.flutterflow.io",
+      "rate": null
+    },
+    {
+      "slug": "haiku-animator",
+      "name": "Haiku",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://haikuforteams.com",
+      "pricingUrl": "https://haikuforteams.com",
+      "rate": null
+    },
+    {
+      "slug": "jitter",
+      "name": "Jitter",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://jitter.video",
+      "pricingUrl": "https://jitter.video",
+      "rate": null
+    },
+    {
+      "slug": "lottiefiles",
+      "name": "LottieFiles",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://lottiefiles.com",
+      "pricingUrl": "https://lottiefiles.com",
+      "rate": null
+    },
+    {
+      "slug": "marvel",
+      "name": "Marvel",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://marvelapp.com",
+      "pricingUrl": "https://marvelapp.com",
+      "rate": null
+    },
+    {
+      "slug": "mastergo",
+      "name": "MasterGo",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://mastergo.com",
+      "pricingUrl": "https://mastergo.com",
+      "rate": null
+    },
+    {
+      "slug": "mockplus",
+      "name": "Mockplus",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://www.mockplus.com",
+      "pricingUrl": "https://www.mockplus.com",
+      "rate": null
+    },
+    {
+      "slug": "motiff",
+      "name": "Motiff",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://motiff.com",
+      "pricingUrl": "https://motiff.com",
+      "rate": null
+    },
+    {
+      "slug": "origami-studio",
+      "name": "Origami Studio",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://origami.design",
+      "pricingUrl": "https://origami.design",
+      "rate": null
+    },
+    {
+      "slug": "phase",
+      "name": "Phase",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://www.phase.com",
+      "pricingUrl": "https://www.phase.com",
+      "rate": null
+    },
+    {
+      "slug": "pixso",
+      "name": "Pixso",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://pixso.net",
+      "pricingUrl": "https://pixso.net",
+      "rate": null
+    },
+    {
+      "slug": "proto-io",
+      "name": "Proto.io",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://proto.io",
+      "pricingUrl": "https://proto.io",
+      "rate": null
+    },
+    {
+      "slug": "protopie",
+      "name": "ProtoPie",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "High-fidelity sensor and variable interaction prototyping.",
+      "url": "https://www.protopie.io",
+      "pricingUrl": "https://www.protopie.io",
+      "rate": null
+    },
+    {
+      "slug": "readymag",
+      "name": "Readymag",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://readymag.com",
+      "pricingUrl": "https://readymag.com",
+      "rate": null
+    },
+    {
+      "slug": "rive",
+      "name": "Rive",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://rive.app",
+      "pricingUrl": "https://rive.app",
+      "rate": null
+    },
+    {
+      "slug": "spline",
+      "name": "Spline",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://spline.design",
+      "pricingUrl": "https://spline.design",
+      "rate": null
+    },
+    {
+      "slug": "v0-ui",
+      "name": "v0",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://v0.dev",
+      "pricingUrl": "https://v0.dev",
+      "rate": null
+    },
+    {
+      "slug": "vectary",
+      "name": "Vectary",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://www.vectary.com",
+      "pricingUrl": "https://www.vectary.com",
+      "rate": null
+    },
+    {
+      "slug": "webflow",
+      "name": "Webflow",
+      "cat": "ui-design",
+      "model": "quote",
+      "desc": "Interface design and interactive prototyping platform.",
+      "url": "https://webflow.com",
+      "pricingUrl": "https://webflow.com",
+      "rate": null
+    },
+    {
+      "slug": "conceptboard",
+      "name": "Conceptboard",
+      "cat": "whiteboarding",
+      "model": "commercial",
+      "desc": "European GDPR-hosted team whiteboard and visual hub.",
+      "url": "https://conceptboard.com",
+      "pricingUrl": "https://conceptboard.com/pricing/",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Premium",
+        "annualMonthly": 6,
+        "monthlyRate": 7.5,
+        "note": "Premium $6/user/mo annual; Business $12/user/mo; Data Center $16.80",
+        "sourceUrl": "https://conceptboard.com/pricing/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "excalidraw-plus",
+      "name": "Excalidraw+",
+      "cat": "whiteboarding",
+      "model": "commercial",
+      "desc": "Hosted collaborative tier for Excalidraw sketches.",
+      "url": "https://plus.excalidraw.com",
+      "pricingUrl": "https://plus.excalidraw.com/pricing",
+      "rate": {
+        "unit": "per_designer",
+        "planName": "Plus",
+        "annualMonthly": 6,
+        "monthlyRate": 7,
+        "note": "Hosted Excalidraw+ workspace at $6/user/mo annual ($7 monthly)",
+        "sourceUrl": "https://plus.excalidraw.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "miro",
+      "name": "Miro",
+      "cat": "whiteboarding",
+      "model": "freemium",
+      "desc": "Collaborative infinite whiteboard for product teams.",
+      "url": "https://miro.com",
+      "pricingUrl": "https://miro.com/pricing/",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Starter",
+        "annualMonthly": 8,
+        "monthlyRate": 10,
+        "note": "Free $0; Starter $8/member/mo annual (save 20%, $10 monthly); Business $20/member/mo annual",
+        "sourceUrl": "https://miro.com/pricing/",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "mural",
+      "name": "Mural",
+      "cat": "whiteboarding",
+      "model": "freemium",
+      "desc": "Facilitated team whiteboard for workshops and sprints.",
+      "url": "https://www.mural.co",
+      "pricingUrl": "https://www.mural.co/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Team+",
+        "annualMonthly": 9.99,
+        "monthlyRate": 12,
+        "note": "Free $0; Team+ $9.99/member/mo annual ($12 monthly); Business $17.99/member/mo annual",
+        "sourceUrl": "https://www.mural.co/pricing",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "whimsical",
+      "name": "Whimsical",
+      "cat": "whiteboarding",
+      "model": "freemium",
+      "desc": "Fast wireframes, flowcharts, mind maps, and docs.",
+      "url": "https://whimsical.com",
+      "pricingUrl": "https://whimsical.com/pricing",
+      "rate": {
+        "unit": "per_designer",
+        "planName": "Pro",
+        "annualMonthly": 10,
+        "monthlyRate": 12,
+        "note": "Free $0 (viewers always free); Pro $10/editor/mo annual ($12 monthly); Business $20/$24",
+        "sourceUrl": "https://whimsical.com/pricing",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "drawnix-oss",
+      "name": "Drawnix",
+      "cat": "whiteboarding",
+      "model": "oss",
+      "desc": "Open-source whiteboard supporting mind maps and flows.",
+      "url": "https://drawnix.com",
+      "pricingUrl": "https://github.com/plait-board/drawnix",
+      "rate": null,
+      "oss": {
+        "repo": "plait-board/drawnix",
+        "license": "MIT",
+        "stars": 15195,
+        "pushedAt": "2026-12-09",
+        "archived": false
+      }
+    },
+    {
+      "slug": "excalidraw-oss",
+      "name": "Excalidraw",
+      "cat": "whiteboarding",
+      "model": "oss",
+      "desc": "Open-source virtual hand-drawn whiteboard and diagram tool.",
+      "url": "https://excalidraw.com",
+      "pricingUrl": "https://github.com/excalidraw/excalidraw",
+      "rate": null,
+      "oss": {
+        "repo": "excalidraw/excalidraw",
+        "license": "MIT",
+        "stars": 138041,
+        "pushedAt": "2026-12-23",
+        "archived": false
+      }
+    },
+    {
+      "slug": "fabricjs-oss",
+      "name": "Fabric.js",
+      "cat": "whiteboarding",
+      "model": "oss",
+      "desc": "Open-source HTML5 canvas object model library.",
+      "url": "https://fabricjs.com",
+      "pricingUrl": "https://github.com/fabricjs/fabric.js",
+      "rate": null,
+      "oss": {
+        "repo": "fabricjs/fabric.js",
+        "license": "MIT",
+        "stars": 31603,
+        "pushedAt": "2026-12-23",
+        "archived": false
+      }
+    },
+    {
+      "slug": "affine-wb",
+      "name": "AFFiNE",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://affine.pro",
+      "pricingUrl": "https://affine.pro",
+      "rate": null
+    },
+    {
+      "slug": "aye-canvas",
+      "name": "Ayoa",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://www.ayoa.com",
+      "pricingUrl": "https://www.ayoa.com",
+      "rate": null
+    },
+    {
+      "slug": "boardmix",
+      "name": "Boardmix",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://boardmix.com",
+      "pricingUrl": "https://boardmix.com",
+      "rate": null
+    },
+    {
+      "slug": "clickup-wb",
+      "name": "ClickUp Whiteboards",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://clickup.com/features/whiteboards",
+      "pricingUrl": "https://clickup.com/features/whiteboards",
+      "rate": null
+    },
+    {
+      "slug": "colla-board",
+      "name": "CollaBoard",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://www.collaboard.app",
+      "pricingUrl": "https://www.collaboard.app",
+      "rate": null
+    },
+    {
+      "slug": "concept-app",
+      "name": "Concepts",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://concepts.app",
+      "pricingUrl": "https://concepts.app",
+      "rate": null
+    },
+    {
+      "slug": "explain-everything",
+      "name": "Explain Everything",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://explaineverything.com",
+      "pricingUrl": "https://explaineverything.com",
+      "rate": null
+    },
+    {
+      "slug": "figjam",
+      "name": "FigJam",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Lightweight Figma whiteboard for flows and retros.",
+      "url": "https://www.figma.com/figjam/",
+      "pricingUrl": "https://www.figma.com/figjam/",
+      "rate": null
+    },
+    {
+      "slug": "heptabase",
+      "name": "Heptabase",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://heptabase.com",
+      "pricingUrl": "https://heptabase.com",
+      "rate": null
+    },
+    {
+      "slug": "jam-alt-pad",
+      "name": "BoardOnTrack",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://boardontrack.com",
+      "pricingUrl": "https://boardontrack.com",
+      "rate": null
+    },
+    {
+      "slug": "jamboard-alt",
+      "name": "Goodnotes Whiteboard",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://www.goodnotes.com",
+      "pricingUrl": "https://www.goodnotes.com",
+      "rate": null
+    },
+    {
+      "slug": "kinopio",
+      "name": "Kinopio",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://kinopio.club",
+      "pricingUrl": "https://kinopio.club",
+      "rate": null
+    },
+    {
+      "slug": "klaxoon",
+      "name": "Klaxoon",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://klaxoon.com",
+      "pricingUrl": "https://klaxoon.com",
+      "rate": null
+    },
+    {
+      "slug": "kosmik",
+      "name": "Kosmik",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://www.kosmik.app",
+      "pricingUrl": "https://www.kosmik.app",
+      "rate": null
+    },
+    {
+      "slug": "limnu",
+      "name": "Limnu",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://limnu.com",
+      "pricingUrl": "https://limnu.com",
+      "rate": null
+    },
+    {
+      "slug": "muse-canvas",
+      "name": "Muse",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://museapp.com",
+      "pricingUrl": "https://museapp.com",
+      "rate": null
+    },
+    {
+      "slug": "mymind",
+      "name": "mymind",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://mymind.com",
+      "pricingUrl": "https://mymind.com",
+      "rate": null
+    },
+    {
+      "slug": "napkin-ai",
+      "name": "Napkin AI",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://www.napkin.ai",
+      "pricingUrl": "https://www.napkin.ai",
+      "rate": null
+    },
+    {
+      "slug": "note-canvas",
+      "name": "Endless Paper",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://endlesspaper.app",
+      "pricingUrl": "https://endlesspaper.app",
+      "rate": null
+    },
+    {
+      "slug": "scrintal",
+      "name": "Scrintal",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://www.scrintal.com",
+      "pricingUrl": "https://www.scrintal.com",
+      "rate": null
+    },
+    {
+      "slug": "stormboard",
+      "name": "Stormboard",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://stormboard.com",
+      "pricingUrl": "https://stormboard.com",
+      "rate": null
+    },
+    {
+      "slug": "tldraw-com",
+      "name": "tldraw",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://www.tldraw.com",
+      "pricingUrl": "https://www.tldraw.com",
+      "rate": null
+    },
+    {
+      "slug": "whiteboard-fi",
+      "name": "Whiteboard.fi",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://whiteboard.fi",
+      "pricingUrl": "https://whiteboard.fi",
+      "rate": null
+    },
+    {
+      "slug": "ziteboard",
+      "name": "Ziteboard",
+      "cat": "whiteboarding",
+      "model": "quote",
+      "desc": "Collaborative online whiteboard and visual workspace.",
+      "url": "https://ziteboard.com",
+      "pricingUrl": "https://ziteboard.com",
+      "rate": null
+    },
+    {
+      "slug": "cacoo",
+      "name": "Cacoo",
+      "cat": "diagramming",
+      "model": "commercial",
+      "desc": "Real-time cloud diagramming by Nulab for teams.",
+      "url": "https://cacoo.com",
+      "pricingUrl": "https://nulab.com/pricing/cacoo/",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Team",
+        "annualMonthly": 6,
+        "monthlyRate": 6,
+        "note": "Collaborative team diagramming plans starting at $6/user/mo",
+        "sourceUrl": "https://nulab.com/pricing/cacoo/",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "gliffy",
+      "name": "Gliffy",
+      "cat": "diagramming",
+      "model": "commercial",
+      "desc": "Atlassian Confluence and Jira diagramming plugin.",
+      "url": "https://www.gliffy.com",
+      "pricingUrl": "https://www.gliffy.com/pricing",
+      "rate": {
+        "unit": "per_member",
+        "planName": "Cloud Team",
+        "annualMonthly": 3.8,
+        "monthlyRate": 3.8,
+        "note": "Confluence/Jira diagramming plans from $2.80\u2013$3.80/user/mo",
+        "sourceUrl": "https://www.gliffy.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "icepanel",
+      "name": "IcePanel",
+      "cat": "diagramming",
+      "model": "freemium",
+      "desc": "C4 model architecture diagramming for software teams.",
+      "url": "https://icepanel.io",
+      "pricingUrl": "https://icepanel.io/pricing",
+      "rate": {
+        "unit": "per_designer",
+        "planName": "Growth",
+        "annualMonthly": 40,
+        "monthlyRate": 40,
+        "note": "Free $0; Growth $40/editor/mo; Scale $80/editor/mo for C4 software architecture",
+        "sourceUrl": "https://icepanel.io/pricing",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "mermaid-chart",
+      "name": "Mermaid Chart",
+      "cat": "diagramming",
+      "model": "commercial",
+      "desc": "Cloud editor and collaboration suite for Mermaid.",
+      "url": "https://www.mermaidchart.com",
+      "pricingUrl": "https://www.mermaidchart.com/pricing",
+      "rate": {
+        "unit": "per_designer",
+        "planName": "Plus",
+        "annualMonthly": 10,
+        "monthlyRate": 10,
+        "note": "Text-to-diagram cloud editor at $10/mo Plus and $20/mo Pro",
+        "sourceUrl": "https://www.mermaidchart.com/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "mindmeister",
+      "name": "MindMeister",
+      "cat": "diagramming",
+      "model": "freemium",
+      "desc": "Collaborative cloud mind mapping for brainstorming.",
+      "url": "https://www.mindmeister.com",
+      "pricingUrl": "https://www.mindmeister.com/pricing",
+      "rate": {
+        "unit": "per_designer",
+        "planName": "Personal",
+        "annualMonthly": 6,
+        "monthlyRate": 6,
+        "note": "Basic $0; Personal $6/mo; Pro $10/mo; Business $15/mo",
+        "sourceUrl": "https://www.mindmeister.com/pricing",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "d2-oss",
+      "name": "D2",
+      "cat": "diagramming",
+      "model": "oss",
+      "desc": "Open-source declarative diagram scripting language.",
+      "url": "https://d2lang.com",
+      "pricingUrl": "https://github.com/d2lang/d2",
+      "rate": null,
+      "oss": {
+        "repo": "d2lang/d2",
+        "license": "MPL-2.0",
+        "stars": 26307,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "diagrams-oss",
+      "name": "Diagrams",
+      "cat": "diagramming",
+      "model": "oss",
+      "desc": "Open-source Python cloud architecture diagram generator.",
+      "url": "https://diagrams.mingrammer.com",
+      "pricingUrl": "https://github.com/mingrammer/diagrams",
+      "rate": null,
+      "oss": {
+        "repo": "mingrammer/diagrams",
+        "license": "MIT",
+        "stars": 42867,
+        "pushedAt": "2026-12-20",
+        "archived": false
+      }
+    },
+    {
+      "slug": "drawio-oss",
+      "name": "draw.io",
+      "cat": "diagramming",
+      "model": "oss",
+      "desc": "Open-source cross-platform flowchart and diagram editor.",
+      "url": "https://www.drawio.com",
+      "pricingUrl": "https://github.com/jgraph/drawio",
+      "rate": null,
+      "oss": {
+        "repo": "jgraph/drawio",
+        "license": "Apache-2.0",
+        "stars": 10032,
+        "pushedAt": "2026-12-23",
+        "archived": false
+      }
+    },
+    {
+      "slug": "kroki-oss",
+      "name": "Kroki",
+      "cat": "diagramming",
+      "model": "oss",
+      "desc": "Open-source unified API for text-based diagrams.",
+      "url": "https://kroki.io",
+      "pricingUrl": "https://github.com/yuzutech/kroki",
+      "rate": null,
+      "oss": {
+        "repo": "yuzutech/kroki",
+        "license": "MIT",
+        "stars": 4445,
+        "pushedAt": "2026-12-22",
+        "archived": false
+      }
+    },
+    {
+      "slug": "markmap-oss",
+      "name": "Markmap",
+      "cat": "diagramming",
+      "model": "oss",
+      "desc": "Open-source Markdown to interactive mindmap viewer.",
+      "url": "https://markmap.js.org",
+      "pricingUrl": "https://github.com/markmap/markmap",
+      "rate": null,
+      "oss": {
+        "repo": "markmap/markmap",
+        "license": "MIT",
+        "stars": 13430,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "mermaid-oss",
+      "name": "Mermaid",
+      "cat": "diagramming",
+      "model": "oss",
+      "desc": "Open-source Markdown-to-diagram generation engine.",
+      "url": "https://mermaid.js.org",
+      "pricingUrl": "https://github.com/mermaid-js/mermaid",
+      "rate": null,
+      "oss": {
+        "repo": "mermaid-js/mermaid",
+        "license": "MIT",
+        "stars": 91636,
+        "pushedAt": "2026-12-25",
+        "archived": false
+      }
+    },
+    {
+      "slug": "plantuml-oss",
+      "name": "PlantUML",
+      "cat": "diagramming",
+      "model": "oss",
+      "desc": "Open-source text-based UML diagram generator.",
+      "url": "https://plantuml.com",
+      "pricingUrl": "https://github.com/plantuml/plantuml",
+      "rate": null,
+      "oss": {
+        "repo": "plantuml/plantuml",
+        "license": "LGPL-3.0",
+        "stars": 13490,
+        "pushedAt": "2026-12-23",
+        "archived": false
+      }
+    },
+    {
+      "slug": "xyflow-oss",
+      "name": "React Flow",
+      "cat": "diagramming",
+      "model": "oss",
+      "desc": "Open-source React and Svelte node-based diagram library.",
+      "url": "https://reactflow.dev",
+      "pricingUrl": "https://github.com/xyflow/xyflow",
+      "rate": null,
+      "oss": {
+        "repo": "xyflow/xyflow",
+        "license": "MIT",
+        "stars": 39491,
+        "pushedAt": "2026-12-23",
+        "archived": false
+      }
+    },
+    {
+      "slug": "archbee-diag",
+      "name": "Arc42",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://arc42.org",
+      "pricingUrl": "https://arc42.org",
+      "rate": null
+    },
+    {
+      "slug": "aris-diag",
+      "name": "ARIS",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://www.ariscommunity.com",
+      "pricingUrl": "https://www.ariscommunity.com",
+      "rate": null
+    },
+    {
+      "slug": "azimutt",
+      "name": "Azimutt",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://azimutt.app",
+      "pricingUrl": "https://azimutt.app",
+      "rate": null
+    },
+    {
+      "slug": "bpmn-camunda",
+      "name": "Camunda Modeler",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://camunda.com/platform/modeler/",
+      "pricingUrl": "https://camunda.com/platform/modeler/",
+      "rate": null
+    },
+    {
+      "slug": "chartdb",
+      "name": "ChartDB",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://chartdb.io",
+      "pricingUrl": "https://chartdb.io",
+      "rate": null
+    },
+    {
+      "slug": "cloudcraft",
+      "name": "Cloudcraft",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://www.cloudcraft.co",
+      "pricingUrl": "https://www.cloudcraft.co",
+      "rate": null
+    },
+    {
+      "slug": "coggle",
+      "name": "Coggle",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://coggle.it",
+      "pricingUrl": "https://coggle.it",
+      "rate": null
+    },
+    {
+      "slug": "creately",
+      "name": "Creately",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Visual canvas with database-backed diagramming shapes.",
+      "url": "https://creately.com",
+      "pricingUrl": "https://creately.com",
+      "rate": null
+    },
+    {
+      "slug": "dbdiagram",
+      "name": "dbdiagram.io",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://dbdiagram.io",
+      "pricingUrl": "https://dbdiagram.io",
+      "rate": null
+    },
+    {
+      "slug": "drawsql",
+      "name": "DrawSQL",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://drawsql.app",
+      "pricingUrl": "https://drawsql.app",
+      "rate": null
+    },
+    {
+      "slug": "edrawmax",
+      "name": "EdrawMax",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://www.edrawsoft.com/edraw-max/",
+      "pricingUrl": "https://www.edrawsoft.com/edraw-max/",
+      "rate": null
+    },
+    {
+      "slug": "edrawmind",
+      "name": "EdrawMind",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://www.edrawmind.com",
+      "pricingUrl": "https://www.edrawmind.com",
+      "rate": null
+    },
+    {
+      "slug": "eraser-io",
+      "name": "Eraser",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://www.eraser.io",
+      "pricingUrl": "https://www.eraser.io",
+      "rate": null
+    },
+    {
+      "slug": "gitmind",
+      "name": "GitMind",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://gitmind.com",
+      "pricingUrl": "https://gitmind.com",
+      "rate": null
+    },
+    {
+      "slug": "holistics-db",
+      "name": "dbdocs",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://dbdocs.io",
+      "pricingUrl": "https://dbdocs.io",
+      "rate": null
+    },
+    {
+      "slug": "ilograph",
+      "name": "Ilograph",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://www.ilograph.com",
+      "pricingUrl": "https://www.ilograph.com",
+      "rate": null
+    },
+    {
+      "slug": "mindnode",
+      "name": "MindNode",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://www.mindnode.com",
+      "pricingUrl": "https://www.mindnode.com",
+      "rate": null
+    },
+    {
+      "slug": "omnigraffle",
+      "name": "OmniGraffle",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://www.omnigroup.com/omnigraffle",
+      "pricingUrl": "https://www.omnigroup.com/omnigraffle",
+      "rate": null
+    },
+    {
+      "slug": "sequencediagram",
+      "name": "SequenceDiagram.org",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://sequencediagram.org",
+      "pricingUrl": "https://sequencediagram.org",
+      "rate": null
+    },
+    {
+      "slug": "signavio",
+      "name": "SAP Signavio",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://www.signavio.com",
+      "pricingUrl": "https://www.signavio.com",
+      "rate": null
+    },
+    {
+      "slug": "smartdraw",
+      "name": "SmartDraw",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://www.smartdraw.com",
+      "pricingUrl": "https://www.smartdraw.com",
+      "rate": null
+    },
+    {
+      "slug": "structurizr",
+      "name": "Structurizr",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://structurizr.com",
+      "pricingUrl": "https://structurizr.com",
+      "rate": null
+    },
+    {
+      "slug": "visio",
+      "name": "Microsoft Visio",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://www.microsoft.com/microsoft-365/visio/flowchart-software",
+      "pricingUrl": "https://www.microsoft.com/microsoft-365/visio/flowchart-software",
+      "rate": null
+    },
+    {
+      "slug": "xmind",
+      "name": "Xmind",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://xmind.app",
+      "pricingUrl": "https://xmind.app",
+      "rate": null
+    },
+    {
+      "slug": "yfiles",
+      "name": "yWorks",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://www.yworks.com",
+      "pricingUrl": "https://www.yworks.com",
+      "rate": null
+    },
+    {
+      "slug": "zenuml",
+      "name": "ZenUML",
+      "cat": "diagramming",
+      "model": "quote",
+      "desc": "Flowchart, mindmap, and architecture diagram tool.",
+      "url": "https://zenuml.com",
+      "pricingUrl": "https://zenuml.com",
+      "rate": null
+    },
+    {
+      "slug": "flowmapp",
+      "name": "FlowMapp",
+      "cat": "wireframing",
+      "model": "freemium",
+      "desc": "UX sitemap, user flow, and planning workspace.",
+      "url": "https://www.flowmapp.com",
+      "pricingUrl": "https://www.flowmapp.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Pro",
+        "annualMonthly": 8.25,
+        "monthlyRate": 15,
+        "note": "Free $0; Pro $8.25/mo annual ($15 monthly); Team $19.25/$35; Agency $54.45/$99",
+        "sourceUrl": "https://www.flowmapp.com/pricing",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "octopus-do",
+      "name": "Octopus.do",
+      "cat": "wireframing",
+      "model": "commercial",
+      "desc": "Visual website sitemap and content planner.",
+      "url": "https://octopus.do",
+      "pricingUrl": "https://octopus.do/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Pro",
+        "annualMonthly": 7,
+        "monthlyRate": 8,
+        "note": "Visual sitemap builder tiers at $84/yr ($7/mo) and $168/yr ($14/mo)",
+        "sourceUrl": "https://octopus.do/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "uizard",
+      "name": "Uizard",
+      "cat": "wireframing",
+      "model": "freemium",
+      "desc": "AI-assisted wireframing and quick UI mockups.",
+      "url": "https://uizard.io",
+      "pricingUrl": "https://uizard.io/pricing/",
+      "rate": {
+        "unit": "per_designer",
+        "planName": "Pro",
+        "annualMonthly": 12,
+        "monthlyRate": 19,
+        "note": "Free $0; Pro $12/creator/mo annual ($19 monthly); Business $39/creator/mo",
+        "sourceUrl": "https://uizard.io/pricing/",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "jointjs-oss",
+      "name": "JointJS",
+      "cat": "wireframing",
+      "model": "oss",
+      "desc": "Open-source interactive diagramming JavaScript framework.",
+      "url": "https://www.jointjs.com",
+      "pricingUrl": "https://github.com/clientIO/joint",
+      "rate": null,
+      "oss": {
+        "repo": "clientIO/joint",
+        "license": "MPL-2.0",
+        "stars": 5410,
+        "pushedAt": "2026-12-22",
+        "archived": false
+      }
+    },
+    {
+      "slug": "ballpark",
+      "name": "Ballpark",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://www.ballparkhq.com",
+      "pricingUrl": "https://www.ballparkhq.com",
+      "rate": null
+    },
+    {
+      "slug": "balsamiq",
+      "name": "Balsamiq",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://balsamiq.com",
+      "pricingUrl": "https://balsamiq.com",
+      "rate": null
+    },
+    {
+      "slug": "builder-io",
+      "name": "Builder.io",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://www.builder.io",
+      "pricingUrl": "https://www.builder.io",
+      "rate": null
+    },
+    {
+      "slug": "dovetail-ux",
+      "name": "Dovetail",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://dovetail.com",
+      "pricingUrl": "https://dovetail.com",
+      "rate": null
+    },
+    {
+      "slug": "dynomapper",
+      "name": "DYNO Mapper",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://dynomapper.com",
+      "pricingUrl": "https://dynomapper.com",
+      "rate": null
+    },
+    {
+      "slug": "fluid-ui",
+      "name": "Fluid UI",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://www.fluidui.com",
+      "pricingUrl": "https://www.fluidui.com",
+      "rate": null
+    },
+    {
+      "slug": "framebox-alt",
+      "name": "UXPin Merge",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://www.uxpin.com/merge",
+      "pricingUrl": "https://www.uxpin.com/merge",
+      "rate": null
+    },
+    {
+      "slug": "gloomaps",
+      "name": "Gloomaps",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://www.gloomaps.com",
+      "pricingUrl": "https://www.gloomaps.com",
+      "rate": null
+    },
+    {
+      "slug": "just-wire",
+      "name": "Pidoco",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://pidoco.com",
+      "pricingUrl": "https://pidoco.com",
+      "rate": null
+    },
+    {
+      "slug": "lyssna",
+      "name": "Lyssna",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://www.lyssna.com",
+      "pricingUrl": "https://www.lyssna.com",
+      "rate": null
+    },
+    {
+      "slug": "maze-ux",
+      "name": "Maze",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://maze.co",
+      "pricingUrl": "https://maze.co",
+      "rate": null
+    },
+    {
+      "slug": "mockflow",
+      "name": "MockFlow",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://mockflow.com",
+      "pricingUrl": "https://mockflow.com",
+      "rate": null
+    },
+    {
+      "slug": "moqups",
+      "name": "Moqups",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://moqups.com",
+      "pricingUrl": "https://moqups.com",
+      "rate": null
+    },
+    {
+      "slug": "ninjamock",
+      "name": "NinjaMock",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://ninjamock.com",
+      "pricingUrl": "https://ninjamock.com",
+      "rate": null
+    },
+    {
+      "slug": "optimal-ux",
+      "name": "Optimal Workshop",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://www.optimalworkshop.com",
+      "pricingUrl": "https://www.optimalworkshop.com",
+      "rate": null
+    },
+    {
+      "slug": "overflow",
+      "name": "Overflow",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://overflow.io",
+      "pricingUrl": "https://overflow.io",
+      "rate": null
+    },
+    {
+      "slug": "pencil-evolus",
+      "name": "Pencil Project",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://pencil.evolus.vn",
+      "pricingUrl": "https://pencil.evolus.vn",
+      "rate": null
+    },
+    {
+      "slug": "relume",
+      "name": "Relume",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://www.relume.io",
+      "pricingUrl": "https://www.relume.io",
+      "rate": null
+    },
+    {
+      "slug": "slickplan",
+      "name": "Slickplan",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://slickplan.com",
+      "pricingUrl": "https://slickplan.com",
+      "rate": null
+    },
+    {
+      "slug": "smaply",
+      "name": "Smaply",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://www.smaply.com",
+      "pricingUrl": "https://www.smaply.com",
+      "rate": null
+    },
+    {
+      "slug": "useberry",
+      "name": "Useberry",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://www.useberry.com",
+      "pricingUrl": "https://www.useberry.com",
+      "rate": null
+    },
+    {
+      "slug": "userzoom",
+      "name": "UserTesting",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://www.usertesting.com",
+      "pricingUrl": "https://www.usertesting.com",
+      "rate": null
+    },
+    {
+      "slug": "ux-tweak",
+      "name": "UXtweak",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://www.uxtweak.com",
+      "pricingUrl": "https://www.uxtweak.com",
+      "rate": null
+    },
+    {
+      "slug": "uxpressia",
+      "name": "UXPressia",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://uxpressia.com",
+      "pricingUrl": "https://uxpressia.com",
+      "rate": null
+    },
+    {
+      "slug": "visily",
+      "name": "Visily",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://www.visily.ai",
+      "pricingUrl": "https://www.visily.ai",
+      "rate": null
+    },
+    {
+      "slug": "wireframe-cc",
+      "name": "Wireframe.cc",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://wireframe.cc",
+      "pricingUrl": "https://wireframe.cc",
+      "rate": null
+    },
+    {
+      "slug": "write-maps",
+      "name": "WriteMaps",
+      "cat": "wireframing",
+      "model": "quote",
+      "desc": "Wireframing, sitemap, and UX research workspace.",
+      "url": "https://writemaps.com",
+      "pricingUrl": "https://writemaps.com",
+      "rate": null
+    },
+    {
+      "slug": "chromatic",
+      "name": "Chromatic",
+      "cat": "design-systems",
+      "model": "freemium",
+      "desc": "Cloud visual testing and review for Storybook.",
+      "url": "https://www.chromatic.com",
+      "pricingUrl": "https://www.chromatic.com/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 179,
+        "monthlyRate": 179,
+        "note": "Free $0 (5,000 snapshots); Starter $179/mo; Standard $399/mo",
+        "sourceUrl": "https://www.chromatic.com/pricing",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "supernova",
+      "name": "Supernova",
+      "cat": "design-systems",
+      "model": "commercial",
+      "desc": "Design system hub with automated token sync.",
+      "url": "https://www.supernova.io",
+      "pricingUrl": "https://www.supernova.io/pricing",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Team",
+        "annualMonthly": 199,
+        "monthlyRate": 199,
+        "note": "Design system and token automation workspace starting at $199/mo",
+        "sourceUrl": "https://www.supernova.io/pricing",
+        "verifiedDate": "2026-12-25"
+      }
+    },
+    {
+      "slug": "zeplin",
+      "name": "Zeplin",
+      "cat": "design-systems",
+      "model": "freemium",
+      "desc": "Developer handoff, specs, and design workspace.",
+      "url": "https://zeplin.io",
+      "pricingUrl": "https://zeplin.io/pricing/",
+      "rate": {
+        "unit": "per_designer",
+        "planName": "Advanced",
+        "annualMonthly": 12,
+        "monthlyRate": 14,
+        "note": "Free $0 (1 project); Basic $13.75/mo flat (1 project); Advanced $12/seat/mo annual (50 projects)",
+        "sourceUrl": "https://zeplin.io/pricing/",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "zeroheight",
+      "name": "zeroheight",
+      "cat": "design-systems",
+      "model": "freemium",
+      "desc": "Design system documentation portal synced with Figma.",
+      "url": "https://zeroheight.com",
+      "pricingUrl": "https://zeroheight.com/pricing/",
+      "rate": {
+        "unit": "flat_tier",
+        "planName": "Starter",
+        "annualMonthly": 49,
+        "monthlyRate": 49,
+        "note": "Free $0; Starter plans from $49/mo for design system documentation hubs",
+        "sourceUrl": "https://zeroheight.com/pricing/",
+        "verifiedDate": "2026-12-25",
+        "freeTier": true
+      }
+    },
+    {
+      "slug": "storybook-oss",
+      "name": "Storybook",
+      "cat": "design-systems",
+      "model": "oss",
+      "desc": "Open-source UI component workshop and docs tool.",
+      "url": "https://storybook.js.org",
+      "pricingUrl": "https://github.com/storybookjs/storybook",
+      "rate": null,
+      "oss": {
+        "repo": "storybookjs/storybook",
+        "license": "MIT",
+        "stars": 92094,
+        "pushedAt": "2026-12-24",
+        "archived": false
+      }
+    },
+    {
+      "slug": "style-dictionary-oss",
+      "name": "Style Dictionary",
+      "cat": "design-systems",
+      "model": "oss",
+      "desc": "Open-source cross-platform design token build system.",
+      "url": "https://styledictionary.com",
+      "pricingUrl": "https://github.com/style-dictionary/style-dictionary",
+      "rate": null,
+      "oss": {
+        "repo": "style-dictionary/style-dictionary",
+        "license": "Apache-2.0",
+        "stars": 4957,
+        "pushedAt": "2026-12-16",
+        "archived": false
+      }
+    },
+    {
+      "slug": "tokens-studio-oss",
+      "name": "Tokens Studio",
+      "cat": "design-systems",
+      "model": "oss",
+      "desc": "Open-source Figma plugin for managing design tokens.",
+      "url": "https://github.com/tokens-studio/figma-plugin",
+      "pricingUrl": "https://github.com/tokens-studio/figma-plugin",
+      "rate": null,
+      "oss": {
+        "repo": "tokens-studio/figma-plugin",
+        "license": "MIT",
+        "stars": 1640,
+        "pushedAt": "2026-12-24",
+        "archived": false
+      }
+    },
+    {
+      "slug": "anima-ds",
+      "name": "Anima",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://www.animaapp.com",
+      "pricingUrl": "https://www.animaapp.com",
+      "rate": null
+    },
+    {
+      "slug": "avocode-alt",
+      "name": "Lingo",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://www.lingoapp.com",
+      "pricingUrl": "https://www.lingoapp.com",
+      "rate": null
+    },
+    {
+      "slug": "backlight",
+      "name": "Backlight",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://backlight.dev",
+      "pricingUrl": "https://backlight.dev",
+      "rate": null
+    },
+    {
+      "slug": "bit-dev",
+      "name": "Bit",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://bit.dev",
+      "pricingUrl": "https://bit.dev",
+      "rate": null
+    },
+    {
+      "slug": "brandpad-ds",
+      "name": "Brandpad",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://brandpad.io",
+      "pricingUrl": "https://brandpad.io",
+      "rate": null
+    },
+    {
+      "slug": "color-box",
+      "name": "ColorBox",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://colorbox.io",
+      "pricingUrl": "https://colorbox.io",
+      "rate": null
+    },
+    {
+      "slug": "coolors-ds",
+      "name": "Coolors",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://coolors.co",
+      "pricingUrl": "https://coolors.co",
+      "rate": null
+    },
+    {
+      "slug": "dsm-alt-interplay",
+      "name": "Interplay",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://interplay.io",
+      "pricingUrl": "https://interplay.io",
+      "rate": null
+    },
+    {
+      "slug": "figmify-alt-penpot",
+      "name": "Sizzy",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://sizzy.co",
+      "pricingUrl": "https://sizzy.co",
+      "rate": null
+    },
+    {
+      "slug": "frontify-ds",
+      "name": "Frontify",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://www.frontify.com",
+      "pricingUrl": "https://www.frontify.com",
+      "rate": null
+    },
+    {
+      "slug": "histoire-ds",
+      "name": "Histoire",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://histoire.dev",
+      "pricingUrl": "https://histoire.dev",
+      "rate": null
+    },
+    {
+      "slug": "hoverify",
+      "name": "Hoverify",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://tryhoverify.com",
+      "pricingUrl": "https://tryhoverify.com",
+      "rate": null
+    },
+    {
+      "slug": "hyma-ds",
+      "name": "Tokens Studio Pro",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://tokens.studio",
+      "pricingUrl": "https://tokens.studio",
+      "rate": null
+    },
+    {
+      "slug": "kombai-ds",
+      "name": "Kombai",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://kombai.com",
+      "pricingUrl": "https://kombai.com",
+      "rate": null
+    },
+    {
+      "slug": "ladle-ds",
+      "name": "Ladle",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://ladle.dev",
+      "pricingUrl": "https://ladle.dev",
+      "rate": null
+    },
+    {
+      "slug": "leonardo-ds",
+      "name": "Leonardo",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://leonardocolor.io",
+      "pricingUrl": "https://leonardocolor.io",
+      "rate": null
+    },
+    {
+      "slug": "locofy-ds",
+      "name": "Locofy",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://www.locofy.ai",
+      "pricingUrl": "https://www.locofy.ai",
+      "rate": null
+    },
+    {
+      "slug": "modulz-alt-radix",
+      "name": "Radix UI",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://www.radix-ui.com",
+      "pricingUrl": "https://www.radix-ui.com",
+      "rate": null
+    },
+    {
+      "slug": "omlet-ds",
+      "name": "Omlet",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://omlet.dev",
+      "pricingUrl": "https://omlet.dev",
+      "rate": null
+    },
+    {
+      "slug": "polypane",
+      "name": "Polypane",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://polypane.app",
+      "pricingUrl": "https://polypane.app",
+      "rate": null
+    },
+    {
+      "slug": "responsively",
+      "name": "Responsively",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://responsively.app",
+      "pricingUrl": "https://responsively.app",
+      "rate": null
+    },
+    {
+      "slug": "stark-a11y",
+      "name": "Stark",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://www.getstark.co",
+      "pricingUrl": "https://www.getstark.co",
+      "rate": null
+    },
+    {
+      "slug": "typescale-ds",
+      "name": "Typescale",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://typescale.com",
+      "pricingUrl": "https://typescale.com",
+      "rate": null
+    },
+    {
+      "slug": "visbug-alt",
+      "name": "PixelSnap",
+      "cat": "design-systems",
+      "model": "quote",
+      "desc": "Design system documentation and handoff platform.",
+      "url": "https://getpixelsnap.com",
+      "pricingUrl": "https://getpixelsnap.com",
+      "rate": null
+    }
+  ]
+}

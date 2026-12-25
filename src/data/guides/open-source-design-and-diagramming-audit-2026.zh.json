@@ -1,0 +1,515 @@
+{
+  "slug": "open-source-design-and-diagramming-audit-2026",
+  "title": "开源设计与绘图工具 SPDX 许可证审查报告（2026）",
+  "subtitle": "完整列出 FrameTrogon 目录内 19 个 SPDX 清晰的活跃开源仓库（合计 636,598 颗 GitHub 星标，0 个归档），以及 5 个因 NOASSERTION 或已归档被剔除的受检仓库。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本文仅提供公开定价与 SPDX 元数据参考信息，不构成法律或许可证咨询意见、无障碍合规认证、知识产权审查结论或结构工程签字确认。商业发布或内部部署前，请法务团队直接审阅上游 LICENSE 文件、声明与间接依赖项。",
+  "sections": [
+    {
+      "heading": "1. 审查范围与核验汇总（2026-12-25）",
+      "paragraphs": [
+        "截至 2026-12-25，FrameTrogon 共收录 166 款平台，其中 41 款具备公开定价或 SPDX 清晰的开源分类（10 款商业付费、12 款免费增值、19 个活跃且 SPDX 清晰的开源仓库），其余 125 款需要联系厂商询价。",
+        "本次审查共检测 24 个 GitHub 仓库：其中 19 个活跃、未归档且 SPDX 清晰的仓库纳入目录开源档位，合计 636,598 颗 GitHub 星标；另有 5 个结果为 NOASSERTION 或已归档的仓库未纳入开源档位，仅在本文中单独列出供人工核查。"
+      ],
+      "bullets": [
+        "已纳入开源档位：19 个仓库，合计 636,598 颗 GitHub 星标，0 个已归档。",
+        "近期维护情况：19 个已纳入仓库的最近代码更新日期全部落在 2026-11-03 至 2026-12-25 之间。",
+        "剔除审查记录：5 个受检仓库标记为 NOASSERTION 或 archived=True（tldraw/tldraw、konvajs/konva、bpmn-io/bpmn-js、inkscape/inkscape 与 graphviz/graphviz）。",
+        "使用边界说明：清晰的 SPDX 标签只用于初步筛选，不能替代法务对仓库完整许可证文本和第三方素材的逐项审查。"
+      ]
+    },
+    {
+      "heading": "2. SPDX 许可证分布（19 个活跃仓库）",
+      "paragraphs": [
+        "在 19 个已纳入仓库中，超过半数（10 个，共 470,442 颗星标）采用宽松的 MIT 许可证，另有 3 个采用 Apache-2.0；涉及开源传染义务的许可证包括 MPL-2.0（3 个）、GPL-3.0（2 个）和 LGPL-3.0（1 个）。",
+        "选型时应结合实际使用方式判断：仅在公司内部使用的绘图或设计工具，与把源码库直接嵌入对外收费 SaaS 或桌面客户端相比，需要核对的法律义务差异较大。"
+      ],
+      "table": {
+        "headers": [
+          "SPDX 标识",
+          "活跃仓库数",
+          "合计 GitHub 星标",
+          "许可证类型说明",
+          "包含仓库"
+        ],
+        "rows": [
+          [
+            "MIT",
+            "10",
+            "470,442",
+            "宽松许可证",
+            "excalidraw/excalidraw, storybookjs/storybook, mermaid-js/mermaid, mingrammer/diagrams, xyflow/xyflow, fabricjs/fabric.js, plait-board/drawnix, markmap/markmap, yuzutech/kroki, tokens-studio/figma-plugin"
+          ],
+          [
+            "MPL-2.0",
+            "3",
+            "95,469",
+            "文件级弱传染许可证",
+            "penpot/penpot, d2lang/d2, clientIO/joint"
+          ],
+          [
+            "Apache-2.0",
+            "3",
+            "43,359",
+            "宽松许可证（含专利条款）",
+            "GraphiteEditor/Graphite, jgraph/drawio, style-dictionary/style-dictionary"
+          ],
+          [
+            "GPL-3.0",
+            "2",
+            "13,838",
+            "强传染许可证",
+            "KDE/krita, KlausSchaefers/quant-ux"
+          ],
+          [
+            "LGPL-3.0",
+            "1",
+            "13,490",
+            "库级传染许可证",
+            "plantuml/plantuml"
+          ],
+          [
+            "合计（0 个归档）",
+            "19",
+            "636,598",
+            "全部为活跃且 SPDX 清晰",
+            "已于 2026-12-25 完成核验"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "3. 完整清单：19 个活跃且 SPDX 清晰的仓库",
+      "paragraphs": [
+        "下表逐项列出 2026-12-25 核验快照中的全部 19 个活跃开源仓库，按 GitHub 星标数从高到低排列，星标总和精确等于 636,598，且无任何归档仓库。"
+      ],
+      "table": {
+        "headers": [
+          "仓库名称",
+          "目录短名",
+          "所属分类",
+          "SPDX 许可证",
+          "GitHub 星标",
+          "最近更新日期",
+          "状态"
+        ],
+        "rows": [
+          [
+            "excalidraw/excalidraw",
+            "excalidraw-oss",
+            "whiteboarding",
+            "MIT",
+            "138,041",
+            "2026-12-23",
+            "active"
+          ],
+          [
+            "storybookjs/storybook",
+            "storybook-oss",
+            "design-systems",
+            "MIT",
+            "92,094",
+            "2026-12-24",
+            "active"
+          ],
+          [
+            "mermaid-js/mermaid",
+            "mermaid-oss",
+            "diagramming",
+            "MIT",
+            "91,636",
+            "2026-12-25",
+            "active"
+          ],
+          [
+            "penpot/penpot",
+            "penpot-oss",
+            "ui-design",
+            "MPL-2.0",
+            "63,752",
+            "2026-12-25",
+            "active"
+          ],
+          [
+            "mingrammer/diagrams",
+            "diagrams-oss",
+            "diagramming",
+            "MIT",
+            "42,867",
+            "2026-12-20",
+            "active"
+          ],
+          [
+            "xyflow/xyflow",
+            "xyflow-oss",
+            "diagramming",
+            "MIT",
+            "39,491",
+            "2026-12-23",
+            "active"
+          ],
+          [
+            "fabricjs/fabric.js",
+            "fabricjs-oss",
+            "whiteboarding",
+            "MIT",
+            "31,603",
+            "2026-12-23",
+            "active"
+          ],
+          [
+            "GraphiteEditor/Graphite",
+            "graphite-oss",
+            "ui-design",
+            "Apache-2.0",
+            "28,370",
+            "2026-12-25",
+            "active"
+          ],
+          [
+            "d2lang/d2",
+            "d2-oss",
+            "diagramming",
+            "MPL-2.0",
+            "26,307",
+            "2026-12-25",
+            "active"
+          ],
+          [
+            "plait-board/drawnix",
+            "drawnix-oss",
+            "whiteboarding",
+            "MIT",
+            "15,195",
+            "2026-12-09",
+            "active"
+          ],
+          [
+            "plantuml/plantuml",
+            "plantuml-oss",
+            "diagramming",
+            "LGPL-3.0",
+            "13,490",
+            "2026-12-23",
+            "active"
+          ],
+          [
+            "markmap/markmap",
+            "markmap-oss",
+            "diagramming",
+            "MIT",
+            "13,430",
+            "2026-12-25",
+            "active"
+          ],
+          [
+            "KDE/krita",
+            "krita-oss",
+            "ui-design",
+            "GPL-3.0",
+            "11,051",
+            "2026-12-24",
+            "active"
+          ],
+          [
+            "jgraph/drawio",
+            "drawio-oss",
+            "diagramming",
+            "Apache-2.0",
+            "10,032",
+            "2026-12-23",
+            "active"
+          ],
+          [
+            "clientIO/joint",
+            "jointjs-oss",
+            "wireframing",
+            "MPL-2.0",
+            "5,410",
+            "2026-12-22",
+            "active"
+          ],
+          [
+            "style-dictionary/style-dictionary",
+            "style-dictionary-oss",
+            "design-systems",
+            "Apache-2.0",
+            "4,957",
+            "2026-12-16",
+            "active"
+          ],
+          [
+            "yuzutech/kroki",
+            "kroki-oss",
+            "diagramming",
+            "MIT",
+            "4,445",
+            "2026-12-22",
+            "active"
+          ],
+          [
+            "KlausSchaefers/quant-ux",
+            "quant-ux-oss",
+            "ui-design",
+            "GPL-3.0",
+            "2,787",
+            "2026-11-03",
+            "active"
+          ],
+          [
+            "tokens-studio/figma-plugin",
+            "tokens-studio-oss",
+            "design-systems",
+            "MIT",
+            "1,640",
+            "2026-12-24",
+            "active"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "4. 分类分布与已核验付费参考价",
+      "paragraphs": [
+        "diagramming（绘图）拥有最多 SPDX 清晰的活跃开源项目（39 款中的 8 个），其次是 ui-design（33 款中的 4 个）、whiteboarding（32 款中的 3 个）、design-systems（31 款中的 3 个）以及 wireframing（31 款中的 1 个）。",
+        "采购评估时，可把每个开源项目与同类别的公开付费起步价直接对比，判断自建运维投入是否比按月或按年订阅更划算。"
+      ],
+      "table": {
+        "headers": [
+          "所属分类",
+          "目录总数",
+          "活跃开源数",
+          "同类别已核验付费参考价（年付美元）"
+        ],
+        "rows": [
+          [
+            "diagramming",
+            "39",
+            "8",
+            "Gliffy $3.8/用户/月；Cacoo $6/用户/月；MindMeister $6/月；Mermaid Chart $10/月；IcePanel $40/编辑/月"
+          ],
+          [
+            "ui-design",
+            "33",
+            "4",
+            "Framer $10/月；Sketch $12/编辑/月；UXPin $13/月；Figma Pro Full $16/月（Dev $12/月）；Justinmind $19/月"
+          ],
+          [
+            "whiteboarding",
+            "32",
+            "3",
+            "Excalidraw+ $6/用户/月；Conceptboard $6/用户/月；Miro $8/成员/月；Mural $9.99/成员/月；Whimsical $10/编辑/月"
+          ],
+          [
+            "design-systems",
+            "31",
+            "3",
+            "Zeplin Advanced $12/席位/月（Basic 固定 $13.75/月）；zeroheight $49/月；Chromatic $179/月；Supernova $199/月"
+          ],
+          [
+            "wireframing",
+            "31",
+            "1",
+            "Octopus.do $7/月（$84/年）；FlowMapp $8.25/月；Uizard Pro $12/创作者/月（Business $39/创作者/月）"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "5. 未纳入开源档位：5 个 NOASSERTION 或已归档仓库",
+      "paragraphs": [
+        "在 2026-12-25 检测中，另有 5 个仓库被排除在 FrameTrogon 开源档位之外。其中 4 个尚未归档，但 GitHub 自动检测返回 NOASSERTION；另 1 个（graphviz/graphviz）同时返回 NOASSERTION 与 archived=True。",
+        "被剔除并不意味着项目不安全、停止开发或禁止商用，仅说明自动许可证识别无法给出单一标准 SPDX 标识，或受检 GitHub 仓库已归档，因此使用前需要人工核对官方许可证与实际维护地址。"
+      ],
+      "table": {
+        "headers": [
+          "仓库名称",
+          "检测结果",
+          "GitHub 星标",
+          "最近更新日期",
+          "归档标记",
+          "剔除说明"
+        ],
+        "rows": [
+          [
+            "tldraw/tldraw",
+            "NOASSERTION",
+            "51,956",
+            "2026-12-23",
+            "archived=False",
+            "自动识别结果不唯一或含定制条款（NOASSERTION），需人工法务审查"
+          ],
+          [
+            "konvajs/konva",
+            "NOASSERTION",
+            "15,516",
+            "2026-12-25",
+            "archived=False",
+            "自动识别结果不唯一或含定制条款（NOASSERTION），需人工法务审查"
+          ],
+          [
+            "bpmn-io/bpmn-js",
+            "NOASSERTION",
+            "9,796",
+            "2026-12-23",
+            "archived=False",
+            "自动识别结果不唯一或含定制条款（NOASSERTION），需人工法务审查"
+          ],
+          [
+            "inkscape/inkscape",
+            "NOASSERTION",
+            "4,232",
+            "2022-03-03",
+            "archived=False",
+            "返回 NOASSERTION 且 GitHub 镜像最近更新停在 2022-03-03，请核查官方上游仓库"
+          ],
+          [
+            "graphviz/graphviz",
+            "NOASSERTION",
+            "5",
+            "n/a",
+            "archived=True",
+            "GitHub 仓库已归档（archived=True），返回 NOASSERTION 且无更新日期"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "6. 自建开源部署前的 5 项核查清单",
+      "paragraphs": [
+        "即使是星标较高、2026 年更新活跃的 MIT 或 Apache-2.0 项目，在公司内部全面部署或嵌入产品前，也建议完成以下 5 项检查。"
+      ],
+      "bullets": [
+        "审阅上游 LICENSE 与 NOTICE 文件：确认图标、字体、示例素材或可选插件是否使用了与主仓库 SPDX 标签不同的条款。",
+        "核查间接依赖项许可证：对自建镜像中引入的 npm、Go、Java、Python 或 Rust 依赖生成完整组件清单并逐项复核。",
+        "按发布方式核对传染义务：如果修改源码或随产品分发 MPL-2.0（penpot/penpot、d2lang/d2、clientIO/joint）、LGPL-3.0（plantuml/plantuml）或 GPL-3.0（KDE/krita、KlausSchaefers/quant-ux），请先交法务确认。",
+        "核算自建运维工时：将服务器托管、单点登录接入、备份与安全补丁工时，与 Excalidraw+（年付 $6/用户/月）或 Mermaid Chart（$10/月）等托管方案做成本对比。",
+        "确认真实官方维护地址：对 inkscape/inkscape（2022-03-03 更新）与 graphviz/graphviz（GitHub archived=True）等被剔除记录，先查证其非 GitHub 官方托管站后再做维护判断。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "为什么 FrameTrogon 统计出的合计星标正好是 636,598？",
+      "a": "636,598 是 2026-12-25 核验通过的 19 个活跃、未归档且 SPDX 清晰的仓库星标总和。5 个被剔除的 NOASSERTION 或已归档仓库未计入这一总数。"
+    },
+    {
+      "q": "为什么 tldraw/tldraw、konvajs/konva、bpmn-io/bpmn-js、inkscape/inkscape 和 graphviz/graphviz 被剔除？",
+      "a": "这 5 个受检仓库在 GitHub 自动 SPDX 检查中均返回 NOASSERTION；其中 graphviz/graphviz 还标记为 archived=True 且更新日期为 n/a，inkscape/inkscape 在 GitHub 的最近更新为 2022-03-03。它们仅作审查记录列出，商业使用前需人工审阅上游许可证。"
+    },
+    {
+      "q": "哪些活跃开源仓库在 2026-12-25 当天有更新？",
+      "a": "共有 5 个仓库在 2026-12-25 更新：mermaid-js/mermaid、penpot/penpot、GraphiteEditor/Graphite、d2lang/d2 与 markmap/markmap。另有 3 个在 2026-12-24 更新（storybookjs/storybook、KDE/krita 与 tokens-studio/figma-plugin）；19 个活跃仓库中最早的更新日期也为 2026-11-03（KlausSchaefers/quant-ux）。"
+    },
+    {
+      "q": "MIT / Apache-2.0 与 MPL-2.0 / LGPL-3.0 / GPL-3.0 在采购上有何区别？",
+      "a": "MIT（10 个，470,442 星）与 Apache-2.0（3 个，43,359 星）属于宽松许可证，满足声明要求后通常便于商业集成。MPL-2.0（3 个，95,469 星）、LGPL-3.0（1 个，13,490 星）和 GPL-3.0（2 个，13,838 星）包含从文件级到强传染的不同义务，请由法务结合实际分发场景判断。"
+    },
+    {
+      "q": "SPDX 标签清晰是否等同于知识产权无风险或无障碍合规？",
+      "a": "不等同。本报告仅为公开定价与 SPDX 元数据参考，不构成法律咨询意见、知识产权审查结论、无障碍合规认证或结构工程签字确认。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "excalidraw/excalidraw（MIT）",
+      "url": "https://github.com/excalidraw/excalidraw"
+    },
+    {
+      "label": "storybookjs/storybook（MIT）",
+      "url": "https://github.com/storybookjs/storybook"
+    },
+    {
+      "label": "mermaid-js/mermaid（MIT）",
+      "url": "https://github.com/mermaid-js/mermaid"
+    },
+    {
+      "label": "penpot/penpot（MPL-2.0）",
+      "url": "https://github.com/penpot/penpot"
+    },
+    {
+      "label": "mingrammer/diagrams（MIT）",
+      "url": "https://github.com/mingrammer/diagrams"
+    },
+    {
+      "label": "xyflow/xyflow（MIT）",
+      "url": "https://github.com/xyflow/xyflow"
+    },
+    {
+      "label": "fabricjs/fabric.js（MIT）",
+      "url": "https://github.com/fabricjs/fabric.js"
+    },
+    {
+      "label": "GraphiteEditor/Graphite（Apache-2.0）",
+      "url": "https://github.com/GraphiteEditor/Graphite"
+    },
+    {
+      "label": "d2lang/d2（MPL-2.0）",
+      "url": "https://github.com/d2lang/d2"
+    },
+    {
+      "label": "plait-board/drawnix（MIT）",
+      "url": "https://github.com/plait-board/drawnix"
+    },
+    {
+      "label": "plantuml/plantuml（LGPL-3.0）",
+      "url": "https://github.com/plantuml/plantuml"
+    },
+    {
+      "label": "markmap/markmap（MIT）",
+      "url": "https://github.com/markmap/markmap"
+    },
+    {
+      "label": "KDE/krita（GPL-3.0）",
+      "url": "https://github.com/KDE/krita"
+    },
+    {
+      "label": "jgraph/drawio（Apache-2.0）",
+      "url": "https://github.com/jgraph/drawio"
+    },
+    {
+      "label": "clientIO/joint（MPL-2.0）",
+      "url": "https://github.com/clientIO/joint"
+    },
+    {
+      "label": "style-dictionary/style-dictionary（Apache-2.0）",
+      "url": "https://github.com/style-dictionary/style-dictionary"
+    },
+    {
+      "label": "yuzutech/kroki（MIT）",
+      "url": "https://github.com/yuzutech/kroki"
+    },
+    {
+      "label": "KlausSchaefers/quant-ux（GPL-3.0）",
+      "url": "https://github.com/KlausSchaefers/quant-ux"
+    },
+    {
+      "label": "tokens-studio/figma-plugin（MIT）",
+      "url": "https://github.com/tokens-studio/figma-plugin"
+    },
+    {
+      "label": "tldraw/tldraw（未纳入：NOASSERTION）",
+      "url": "https://github.com/tldraw/tldraw"
+    },
+    {
+      "label": "konvajs/konva（未纳入：NOASSERTION）",
+      "url": "https://github.com/konvajs/konva"
+    },
+    {
+      "label": "bpmn-io/bpmn-js（未纳入：NOASSERTION）",
+      "url": "https://github.com/bpmn-io/bpmn-js"
+    },
+    {
+      "label": "inkscape/inkscape（未纳入：NOASSERTION）",
+      "url": "https://github.com/inkscape/inkscape"
+    },
+    {
+      "label": "graphviz/graphviz（未纳入：NOASSERTION，archived=True）",
+      "url": "https://github.com/graphviz/graphviz"
+    },
+    {
+      "label": "SPDX 许可证清单参考",
+      "url": "https://spdx.org/licenses/"
+    }
+  ]
+}

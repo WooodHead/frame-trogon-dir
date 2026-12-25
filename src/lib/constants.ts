@@ -1,0 +1,9 @@
+export const PRODUCT_ID = "frame-trogon-dir";
+export const BRAND_NAME = "FrameTrogon";
+export const PROD_HOST = "frametrogon.windseed.app";
+export const PROD_ORIGIN = "https://frametrogon.windseed.app";
+export const DEV_ORIGIN = "https://frametrogon-dev.windseed.app";
+export const VERIFIED_DATE = "2026-12-25";
+export const WORKBOOK_PRICE_USD = 12;
+export const FEATURED_PRICE_USD = 29;
+export const DEFAULT_INPUTS = { designers: 4, viewers: 8, projects: 12, cycle: "annual" as const };

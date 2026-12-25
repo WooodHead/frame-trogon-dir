@@ -1,0 +1,626 @@
+{
+  "slug": "whiteboarding-and-diagramming-pricing-2026",
+  "title": "白板与绘图工具定价采购指南（2026）",
+  "subtitle": "对比按成员计费与按编辑计费的成本差异，附 4+8 与 10+25 团队预算表、已核实美元价目及开源替代选项。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本文仅供定价与 SPDX 开源许可信息参考，不构成无障碍合规认证、知识产权审查意见或结构工程签核。",
+  "sections": [
+    {
+      "heading": "目录范围与 2026 年已核实价目表",
+      "paragraphs": [
+        "截至 2026-12-25，FrameTrogon 在五大分类中共收录 166 款工具，其中包含 whiteboarding（32 款）与 diagramming（39 款）。全库有 41 款建立了定价或开源许可记录（10 款商业付费、12 款免费增值、19 款活跃且 SPDX 许可清晰的开源项目），其余 125 款需向厂商询价。",
+        "以下 10 款白板与绘图产品公开了 2026 年已核实的美元价目表：Miro、Mural、Whimsical、Conceptboard、Excalidraw+、Cacoo、Gliffy、Mermaid Chart、IcePanel 与 MindMeister。采购时请重点查看计费方式列，这直接决定了只查看不编辑的成员是否会推高账单。"
+      ],
+      "table": {
+        "headers": [
+          "平台",
+          "分类与类型",
+          "计费方式",
+          "起始年付 / 月付",
+          "已核实套餐说明（美元）",
+          "定价页面"
+        ],
+        "rows": [
+          [
+            "Miro",
+            "whiteboarding / freemium",
+            "per_member",
+            "$8/月（年付）/ $10/月（月付）",
+            "Free $0；Starter $8/成员/月年付（省 20%，月付 $10）；Business $20/成员/月年付",
+            "https://miro.com/pricing/"
+          ],
+          [
+            "Mural",
+            "whiteboarding / freemium",
+            "per_member",
+            "$9.99/月（年付）/ $12/月（月付）",
+            "Free $0；Team+ $9.99/成员/月年付（月付 $12）；Business $17.99/成员/月年付",
+            "https://www.mural.co/pricing"
+          ],
+          [
+            "Whimsical",
+            "whiteboarding / freemium",
+            "per_designer",
+            "$10/月（年付）/ $12/月（月付）",
+            "Free $0（查看者永久免费）；Pro $10/编辑/月年付（月付 $12）；Business $20/$24",
+            "https://whimsical.com/pricing"
+          ],
+          [
+            "Conceptboard",
+            "whiteboarding / commercial",
+            "per_member",
+            "$6/月（年付）/ $7.5/月（月付）",
+            "Premium $6/用户/月年付；Business $12/用户/月；Data Center $16.80",
+            "https://conceptboard.com/pricing/"
+          ],
+          [
+            "Excalidraw+",
+            "whiteboarding / commercial",
+            "per_designer",
+            "$6/月（年付）/ $7/月（月付）",
+            "托管版 Excalidraw+ 工作区，$6/用户/月年付（月付 $7）",
+            "https://plus.excalidraw.com/pricing"
+          ],
+          [
+            "Cacoo",
+            "diagramming / commercial",
+            "per_member",
+            "$6/月（年付）/ $6/月（月付）",
+            "团队协作绘图套餐起步 $6/用户/月",
+            "https://nulab.com/pricing/cacoo/"
+          ],
+          [
+            "Gliffy",
+            "diagramming / commercial",
+            "per_member",
+            "$3.8/月（年付）/ $3.8/月（月付）",
+            "Confluence/Jira 绘图套餐 $2.80–$3.80/用户/月",
+            "https://www.gliffy.com/pricing"
+          ],
+          [
+            "Mermaid Chart",
+            "diagramming / commercial",
+            "per_designer",
+            "$10/月（年付）/ $10/月（月付）",
+            "文本转图表云端编辑器：Plus $10/月、Pro $20/月",
+            "https://www.mermaidchart.com/pricing"
+          ],
+          [
+            "IcePanel",
+            "diagramming / freemium",
+            "per_designer",
+            "$40/月（年付）/ $40/月（月付）",
+            "Free $0；Growth $40/编辑/月；Scale $80/编辑/月（用于 C4 软件架构）",
+            "https://icepanel.io/pricing"
+          ],
+          [
+            "MindMeister",
+            "diagramming / freemium",
+            "per_designer",
+            "$6/月（年付）/ $6/月（月付）",
+            "Basic $0；Personal $6/月；Pro $10/月；Business $15/月",
+            "https://www.mindmeister.com/pricing"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "按成员计费如何放大团队预算",
+      "paragraphs": [
+        "只看官网单价容易低估真实支出，因为白板与绘图工具采用两种截然不同的计费规则。采用 per_member（按成员计费）的产品（Miro、Mural、Conceptboard、Cacoo、Gliffy）通常把工作区内所有加入的成员或关联的 Confluence/Jira 用户都计入账单；采用 per_designer（按编辑计费）的产品（如查看者永久免费的 Whimsical，以及 Mermaid Chart、IcePanel、MindMeister 和目录中按编辑计费的 Excalidraw+）主要按创作者人数计费。",
+        "人员结构越偏向少数人画图、多数人审阅，成本差距越大。4 名编辑加 8 名审阅者的团队共 12 人，按成员计费会产生 3.0 倍的付费席位；10 名编辑加 25 名审阅者共 35 人，按成员计费会达到 3.5 倍。"
+      ],
+      "table": {
+        "headers": [
+          "团队构成（编辑 + 审阅）",
+          "总人数",
+          "按编辑计费席位",
+          "按成员计费席位",
+          "席位放大倍数"
+        ],
+        "rows": [
+          [
+            "4 名编辑 + 8 名审阅",
+            "12",
+            "4",
+            "12",
+            "3.0 倍（多计 200% 席位）"
+          ],
+          [
+            "10 名编辑 + 25 名审阅",
+            "35",
+            "10",
+            "35",
+            "3.5 倍（多计 250% 席位）"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "团队预算示例：4 名编辑 + 8 名审阅（共 12 人）",
+      "paragraphs": [
+        "本表测算常见小团队的年度支出：4 人负责绘制白板或流程图，8 人参与查看和评审。未特别注明时均按年付价格计算。对于 Excalidraw+，目录按 per_designer 计费记录（4 席共 $24/月）；由于官网文字注明 $6/用户/月年付（月付 $7），购买前请核实只读访问权限，若 12 人全部需要付费账户则为 $72/月（$864/年）。"
+      ],
+      "table": {
+        "headers": [
+          "平台与套餐",
+          "计费方式",
+          "计费席位",
+          "单价",
+          "月费合计",
+          "年费合计"
+        ],
+        "rows": [
+          [
+            "Miro Starter（年付）",
+            "per_member",
+            "12",
+            "$8/月",
+            "$96",
+            "$1,152"
+          ],
+          [
+            "Miro Business（年付）",
+            "per_member",
+            "12",
+            "$20/月",
+            "$240",
+            "$2,880"
+          ],
+          [
+            "Mural Team+（年付）",
+            "per_member",
+            "12",
+            "$9.99/月",
+            "$119.88",
+            "$1,438.56"
+          ],
+          [
+            "Mural Business（年付）",
+            "per_member",
+            "12",
+            "$17.99/月",
+            "$215.88",
+            "$2,590.56"
+          ],
+          [
+            "Whimsical Pro（查看者免费）",
+            "per_designer",
+            "4",
+            "$10/月",
+            "$40",
+            "$480"
+          ],
+          [
+            "Whimsical Business（年付）",
+            "per_designer",
+            "4",
+            "$20/月",
+            "$80",
+            "$960"
+          ],
+          [
+            "Conceptboard Premium（年付）",
+            "per_member",
+            "12",
+            "$6/月",
+            "$72",
+            "$864"
+          ],
+          [
+            "Conceptboard Business",
+            "per_member",
+            "12",
+            "$12/月",
+            "$144",
+            "$1,728"
+          ],
+          [
+            "Conceptboard Data Center",
+            "per_member",
+            "12",
+            "$16.80/月",
+            "$201.60",
+            "$2,419.20"
+          ],
+          [
+            "Excalidraw+ Plus（年付）*",
+            "per_designer",
+            "4*",
+            "$6/月",
+            "$24*",
+            "$288*"
+          ],
+          [
+            "Cacoo Team",
+            "per_member",
+            "12",
+            "$6/月",
+            "$72",
+            "$864"
+          ],
+          [
+            "Gliffy（$2.80 低档）",
+            "per_member",
+            "12",
+            "$2.80/月",
+            "$33.60",
+            "$403.20"
+          ],
+          [
+            "Gliffy Cloud Team（$3.80）",
+            "per_member",
+            "12",
+            "$3.80/月",
+            "$45.60",
+            "$547.20"
+          ],
+          [
+            "Mermaid Chart Plus",
+            "per_designer",
+            "4",
+            "$10/月",
+            "$40",
+            "$480"
+          ],
+          [
+            "Mermaid Chart Pro",
+            "per_designer",
+            "4",
+            "$20/月",
+            "$80",
+            "$960"
+          ],
+          [
+            "IcePanel Growth",
+            "per_designer",
+            "4",
+            "$40/月",
+            "$160",
+            "$1,920"
+          ],
+          [
+            "IcePanel Scale",
+            "per_designer",
+            "4",
+            "$80/月",
+            "$320",
+            "$3,840"
+          ],
+          [
+            "MindMeister Personal",
+            "per_designer",
+            "4",
+            "$6/月",
+            "$24",
+            "$288"
+          ],
+          [
+            "MindMeister Pro",
+            "per_designer",
+            "4",
+            "$10/月",
+            "$40",
+            "$480"
+          ],
+          [
+            "MindMeister Business",
+            "per_designer",
+            "4",
+            "$15/月",
+            "$60",
+            "$720"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "团队预算示例：10 名编辑 + 25 名审阅（共 35 人）",
+      "paragraphs": [
+        "扩大到 10 名编辑加 25 名审阅的部门规模后，按编辑 $10 与按成员 $8 的差距非常直观。Whimsical Pro（$10/编辑，查看者免费）仅需 $100/月（$1,200/年），不到 Miro Starter（$280/月，$3,360/年）的一半，也低于 Mural Team+（$349.65/月，$4,195.80/年）的三分之一；即使升到 Whimsical Business（$20/编辑），月费也只有 $200（$2,400/年），而 Miro Business 高达 $700/月（$8,400/年）。",
+        "对于 Excalidraw+，按 10 名编辑计算为 $60/月（$720/年）；如果 35 人都需要付费账号，则达到 $210/月（$2,520/年）。"
+      ],
+      "table": {
+        "headers": [
+          "平台与套餐",
+          "计费方式",
+          "计费席位",
+          "单价",
+          "月费合计",
+          "年费合计"
+        ],
+        "rows": [
+          [
+            "Miro Starter（年付）",
+            "per_member",
+            "35",
+            "$8/月",
+            "$280",
+            "$3,360"
+          ],
+          [
+            "Miro Business（年付）",
+            "per_member",
+            "35",
+            "$20/月",
+            "$700",
+            "$8,400"
+          ],
+          [
+            "Mural Team+（年付）",
+            "per_member",
+            "35",
+            "$9.99/月",
+            "$349.65",
+            "$4,195.80"
+          ],
+          [
+            "Mural Business（年付）",
+            "per_member",
+            "35",
+            "$17.99/月",
+            "$629.65",
+            "$7,555.80"
+          ],
+          [
+            "Whimsical Pro（查看者免费）",
+            "per_designer",
+            "10",
+            "$10/月",
+            "$100",
+            "$1,200"
+          ],
+          [
+            "Whimsical Business（年付）",
+            "per_designer",
+            "10",
+            "$20/月",
+            "$200",
+            "$2,400"
+          ],
+          [
+            "Conceptboard Premium（年付）",
+            "per_member",
+            "35",
+            "$6/月",
+            "$210",
+            "$2,520"
+          ],
+          [
+            "Conceptboard Business",
+            "per_member",
+            "35",
+            "$12/月",
+            "$420",
+            "$5,040"
+          ],
+          [
+            "Conceptboard Data Center",
+            "per_member",
+            "35",
+            "$16.80/月",
+            "$588",
+            "$7,056"
+          ],
+          [
+            "Excalidraw+ Plus（年付）*",
+            "per_designer",
+            "10*",
+            "$6/月",
+            "$60*",
+            "$720*"
+          ],
+          [
+            "Cacoo Team",
+            "per_member",
+            "35",
+            "$6/月",
+            "$210",
+            "$2,520"
+          ],
+          [
+            "Gliffy（$2.80 低档）",
+            "per_member",
+            "35",
+            "$2.80/月",
+            "$98",
+            "$1,176"
+          ],
+          [
+            "Gliffy Cloud Team（$3.80）",
+            "per_member",
+            "35",
+            "$3.80/月",
+            "$133",
+            "$1,596"
+          ],
+          [
+            "Mermaid Chart Plus",
+            "per_designer",
+            "10",
+            "$10/月",
+            "$100",
+            "$1,200"
+          ],
+          [
+            "Mermaid Chart Pro",
+            "per_designer",
+            "10",
+            "$20/月",
+            "$200",
+            "$2,400"
+          ],
+          [
+            "IcePanel Growth",
+            "per_designer",
+            "10",
+            "$40/月",
+            "$400",
+            "$4,800"
+          ],
+          [
+            "IcePanel Scale",
+            "per_designer",
+            "10",
+            "$80/月",
+            "$800",
+            "$9,600"
+          ],
+          [
+            "MindMeister Personal",
+            "per_designer",
+            "10",
+            "$6/月",
+            "$60",
+            "$720"
+          ],
+          [
+            "MindMeister Pro",
+            "per_designer",
+            "10",
+            "$10/月",
+            "$100",
+            "$1,200"
+          ],
+          [
+            "MindMeister Business",
+            "per_designer",
+            "10",
+            "$15/月",
+            "$150",
+            "$1,800"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "按实际工作场景选择工具",
+      "bullets": [
+        "跨部门会议与白板协作：Miro（年付 $8/$20）、Mural（年付 $9.99/$17.99）与 Conceptboard（$6/$12/$16.80）均按成员计费。重视成本时 Conceptboard Premium（$6）低于 Miro 与 Mural；Data Center（$16.80）面向更严格的部署要求。",
+        "流程图与思维导图：Whimsical（年付 $10/$20，查看者免费）与 MindMeister（$6/$10/$15）不会向只读人员收费。需要官方托管手绘白板时，可以考虑 Excalidraw+（年付 $6、月付 $7）。",
+        "接入 Atlassian 工具：Gliffy（$2.80–$3.80/用户/月）在 35 人全部计费时仍只需 $98–$133/月，低于常见通用白板。若更偏好独立协作空间，可看 Cacoo（$6/用户/月）。",
+        "研发与架构文档：Mermaid Chart（Plus $10/月、Pro $20/月）适合以文本生成图表的云端协作；IcePanel（Growth $40/编辑/月、Scale $80/编辑/月）专为 C4 软件架构建模设计，通常由少数架构师维护。"
+      ]
+    },
+    {
+      "heading": "SPDX 许可清晰的活跃开源替代方案",
+      "paragraphs": [
+        "在截至 2026-12-25 收录的 19 个活跃且 SPDX 许可清晰的开源仓库（累计 636,598 颗星标，0 个已归档）中，以下 6 个项目直接覆盖白板协作、手绘草图与文本生成图表场景。另有 5 个许可为 NOASSERTION 或已归档的仓库未纳入开源目录。"
+      ],
+      "table": {
+        "headers": [
+          "仓库名称",
+          "SPDX 许可",
+          "GitHub 星标",
+          "最近更新",
+          "状态",
+          "主要用途与仓库地址"
+        ],
+        "rows": [
+          [
+            "excalidraw/excalidraw",
+            "MIT",
+            "138,041",
+            "2026-12-23",
+            "active",
+            "协作白板画布（https://github.com/excalidraw/excalidraw）"
+          ],
+          [
+            "mermaid-js/mermaid",
+            "MIT",
+            "91,636",
+            "2026-12-25",
+            "active",
+            "文本代码生成图表（https://github.com/mermaid-js/mermaid）"
+          ],
+          [
+            "d2lang/d2",
+            "MPL-2.0",
+            "26,307",
+            "2026-12-25",
+            "active",
+            "现代化图表脚本语言（https://github.com/d2lang/d2）"
+          ],
+          [
+            "plait-board/drawnix",
+            "MIT",
+            "15,195",
+            "2026-12-09",
+            "active",
+            "一体化白板与思维导图（https://github.com/plait-board/drawnix）"
+          ],
+          [
+            "plantuml/plantuml",
+            "LGPL-3.0",
+            "13,490",
+            "2026-12-23",
+            "active",
+            "UML 与架构文本绘图（https://github.com/plantuml/plantuml）"
+          ],
+          [
+            "jgraph/drawio",
+            "Apache-2.0",
+            "10,032",
+            "2026-12-23",
+            "active",
+            "通用流程与技术图表（https://github.com/jgraph/drawio）"
+          ]
+        ]
+      },
+      "bullets": [
+        "削减审阅席位费用：在 Git 仓库内直接使用 mermaid-js/mermaid、d2lang/d2 或 plantuml/plantuml 编写图表，可完全避免为查看人员购买商业席位。",
+        "开源许可差异：MIT（excalidraw/excalidraw、mermaid-js/mermaid、plait-board/drawnix）与 Apache-2.0（jgraph/drawio）限制最少；MPL-2.0（d2lang/d2）对修改后的源文件有公开要求；LGPL-3.0（plantuml/plantuml）允许调用，若修改库源码则须履行对应许可义务。"
+      ]
+    },
+    {
+      "heading": "防止席位失控的采购检查清单",
+      "bullets": [
+        "开放团队邀请前先确认访客与查看者是否收费，特别是 Miro、Mural、Conceptboard、Cacoo 与 Gliffy 等按成员计费的产品。",
+        "核清编辑人数后再选择年付优惠：Miro Starter 年付可省 20%（$8 对 $10），Mural Team+ 从 $12 降至 $9.99，Conceptboard Premium 从 $7.5 降至 $6，Whimsical Pro 从 $12 降至 $10，Excalidraw+ 从 $7 降至 $6。",
+        "每季度清理一次闲置账户，把低频查看人员转为免费只读权限，或将内部技术图表迁移至上述开源工具。",
+        "目录中有 125 款平台需要定制报价，向厂商询价时请书面明确访客权限、续费上限与扩员计费规则。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "为什么 10+25 团队买 Miro 或 Mural 比买 Whimsical 贵这么多？",
+      "a": "Miro 和 Mural 采用按成员计费，10 名编辑加 25 名审阅者合计要买 35 个席位：Miro Starter 年付为 $280/月（$3,360/年），Mural Team+ 年付为 $349.65/月（$4,195.80/年）。Whimsical 查看者永久免费，仅对 10 名编辑收费，Pro 年付只需 $100/月（$1,200/年）。"
+    },
+    {
+      "q": "什么时候 Gliffy 比独立白板产品更省钱？",
+      "a": "Gliffy 的 Confluence/Jira 方案单价为 $2.80–$3.80/用户/月。即使 35 人全部计费，总费用也仅在 $98/月（$1,176/年）到 $133/月（$1,596/年）之间，低于 Miro Starter（$280/月）、Mural Team+（$349.65/月）、Conceptboard Premium（$210/月）与 Cacoo（$210/月）。"
+    },
+    {
+      "q": "Mermaid Chart 和开源 Mermaid 有什么区别？",
+      "a": "mermaid-js/mermaid（MIT 许可，91,636 颗 GitHub 星标，2026-12-25 更新）可免费嵌入文档或代码库中使用。Mermaid Chart 提供托管云端编辑器，Plus $10/月、Pro $20/月。"
+    },
+    {
+      "q": "为什么 IcePanel 定价高达每位编辑 $40 或 $80？",
+      "a": "IcePanel 面向结构化的 C4 软件架构建模，而不是日常头脑风暴。由于它按编辑计费，4 名架构师配合 8 名审阅者的团队在 Growth 档需 $160/月（$1,920/年），Scale 档需 $320/月（$3,840/年）。"
+    },
+    {
+      "q": "本指南能否替代合规认证或法律审查意见？",
+      "a": "不能。文中价格与 SPDX 许可信息核实于 2026-12-25，仅供参考，不构成无障碍合规认证、知识产权审查意见或结构工程签核。"
+    }
+  ],
+  "sources": [
+    { "label": "FrameTrogon 目录站", "url": "https://frametrogon.windseed.app" },
+    { "label": "Miro 定价页", "url": "https://miro.com/pricing/" },
+    { "label": "Mural 定价页", "url": "https://www.mural.co/pricing" },
+    { "label": "Whimsical 定价页", "url": "https://whimsical.com/pricing" },
+    { "label": "Conceptboard 定价页", "url": "https://conceptboard.com/pricing/" },
+    { "label": "Excalidraw+ 定价页", "url": "https://plus.excalidraw.com/pricing" },
+    { "label": "Cacoo 定价页", "url": "https://nulab.com/pricing/cacoo/" },
+    { "label": "Gliffy 定价页", "url": "https://www.gliffy.com/pricing" },
+    { "label": "Mermaid Chart 定价页", "url": "https://www.mermaidchart.com/pricing" },
+    { "label": "IcePanel 定价页", "url": "https://icepanel.io/pricing" },
+    { "label": "MindMeister 定价页", "url": "https://www.mindmeister.com/pricing" },
+    { "label": "excalidraw/excalidraw（GitHub）", "url": "https://github.com/excalidraw/excalidraw" },
+    { "label": "mermaid-js/mermaid（GitHub）", "url": "https://github.com/mermaid-js/mermaid" },
+    { "label": "d2lang/d2（GitHub）", "url": "https://github.com/d2lang/d2" },
+    { "label": "plait-board/drawnix（GitHub）", "url": "https://github.com/plait-board/drawnix" },
+    { "label": "plantuml/plantuml（GitHub）", "url": "https://github.com/plantuml/plantuml" },
+    { "label": "jgraph/drawio（GitHub）", "url": "https://github.com/jgraph/drawio" }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "slug": "wireframing-and-design-systems-pricing-2026",
+  "title": "Wireframing & Design Systems Pricing Guide (2026)",
+  "subtitle": "Verified 2026 USD rate cards for Uizard, FlowMapp, Octopus.do, zeroheight, Supernova, Chromatic, and Zeplin, paired with clean-SPDX open-source alternatives.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational pricing & SPDX reference only. NOT legal or license counsel, accessibility compliance certification, intellectual-property clearance, or structural engineering sign-off. Verify live pricing, seat caps, snapshot quotas, and enterprise contract terms directly with each vendor before purchase.",
+  "sections": [
+    {
+      "heading": "1. Executive Overview & Catalog Coverage (2026)",
+      "paragraphs": [
+        "FrameTrogon tracks 166 design, wireframing, whiteboarding, diagramming, and design-system platforms as of 2026-12-25. Forty-one entries carry modeled public pricing or verified clean-SPDX open-source status (10 commercial, 12 freemium, and 19 active clean-SPDX open-source repositories). The remaining 125 platforms require custom vendor quotes.",
+        "Within this coverage, wireframing accounts for 31 platforms and design-systems accounts for 31 platforms. This guide compares the seven modeled USD rate cards across both categories, plus four clean-SPDX open-source companions teams frequently pair with or evaluate against paid plans."
+      ],
+      "bullets": [
+        "Billing unit split: Uizard and Zeplin Advanced charge per creator or per seat, while FlowMapp, Octopus.do, zeroheight, Supernova, and Chromatic use flat tier pricing.",
+        "Free-tier entry points: Uizard, FlowMapp, zeroheight, Chromatic (5,000 snapshots), and Zeplin (1 project) offer $0 starter access; Octopus.do and Supernova are commercial-only.",
+        "Open-source pairing: Teams with engineering bandwidth can reduce recurring spend by combining Storybook, Style Dictionary, Tokens Studio, or JointJS with selective hosted tiers.",
+        "Quote boundary: Always budget extra review time if team counts, project counts, or snapshot volumes push you into the 125 quote-only products or unlisted enterprise tiers."
+      ]
+    },
+    {
+      "heading": "2. Wireframing & Sitemap Rate Cards (2026 USD)",
+      "paragraphs": [
+        "Wireframing tools split into two distinct purchasing patterns in 2026. Uizard charges per creator for AI-assisted UI wireframing, while FlowMapp and Octopus.do charge flat workspace rates for visual sitemaps, user flows, and content planning.",
+        "For small agencies or cross-functional product squads where many stakeholders need to edit maps occasionally, flat tier plans often stay substantially cheaper than multiplying per-creator fees across a roster."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Model",
+          "Billing Unit",
+          "Modeled Entry Plan",
+          "Annual / Monthly (USD)",
+          "Full Verified 2026 Tier Notes"
+        ],
+        "rows": [
+          [
+            "Uizard",
+            "freemium",
+            "per_designer",
+            "Pro",
+            "$12 / $19 per creator/mo",
+            "Free $0; Pro $12/creator/mo annual ($19 monthly); Business $39/creator/mo"
+          ],
+          [
+            "FlowMapp",
+            "freemium",
+            "flat_tier",
+            "Pro",
+            "$8.25 / $15 per mo",
+            "Free $0; Pro $8.25/mo annual ($15 monthly); Team $19.25/$35; Agency $54.45/$99"
+          ],
+          [
+            "Octopus.do",
+            "commercial",
+            "flat_tier",
+            "Pro",
+            "$7 / $8 per mo",
+            "Visual sitemap builder tiers at $84/yr ($7/mo) and $168/yr ($14/mo)"
+          ]
+        ]
+      },
+      "bullets": [
+        "Uizard annual discount: Choosing annual billing on Pro drops creator pricing from $19/mo to $12/mo (a $7/creator/mo, or $84/creator/yr, savings).",
+        "FlowMapp scaling curve: Paying annually reduces Pro from $15 to $8.25/mo ($99/yr), Team from $35 to $19.25/mo ($231/yr), and Agency from $99 to $54.45/mo ($653.40/yr).",
+        "Octopus.do simplicity: Two predictable flat sitemap tiers cover $84/yr ($7/mo) and $168/yr ($14/mo), avoiding seat-count tracking for light sitemap planning."
+      ]
+    },
+    {
+      "heading": "3. Design Systems, Docs & Visual Testing Rate Cards (2026 USD)",
+      "paragraphs": [
+        "Design-system budgets rarely sit inside a single tool. Documentation hubs (zeroheight), token automation workspaces (Supernova), visual regression testing (Chromatic), and developer handoff workspaces (Zeplin) solve adjacent jobs and are often purchased together.",
+        "Three of the four modeled vendors publish flat tier starting prices that do not rise with every new reader or contributor. Zeplin splits the difference with a flat Basic plan capped at 1 project and a per-seat Advanced plan covering 50 projects."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Model",
+          "Billing Unit",
+          "Modeled Entry Plan",
+          "Annual / Monthly (USD)",
+          "Full Verified 2026 Tier Notes"
+        ],
+        "rows": [
+          [
+            "zeroheight",
+            "freemium",
+            "flat_tier",
+            "Starter",
+            "$49 / $49 per mo",
+            "Free $0; Starter plans from $49/mo for design system documentation hubs"
+          ],
+          [
+            "Supernova",
+            "commercial",
+            "flat_tier",
+            "Team",
+            "$199 / $199 per mo",
+            "Design system and token automation workspace starting at $199/mo"
+          ],
+          [
+            "Chromatic",
+            "freemium",
+            "flat_tier",
+            "Starter",
+            "$179 / $179 per mo",
+            "Free $0 (5,000 snapshots); Starter $179/mo; Standard $399/mo"
+          ],
+          [
+            "Zeplin",
+            "freemium",
+            "per_designer",
+            "Advanced",
+            "$12 / $14 per seat/mo",
+            "Free $0 (1 project); Basic $13.75/mo flat (1 project); Advanced $12/seat/mo annual (50 projects)"
+          ]
+        ]
+      },
+      "bullets": [
+        "zeroheight starting floor: At $49/mo ($588/yr), Starter provides a dedicated documentation hub after teams outgrow the $0 free plan.",
+        "Supernova automation tier: Team starts at $199/mo ($2,388/yr) for structured design-system documentation and token automation workflows.",
+        "Chromatic snapshot jumps: Teams stay at $0 up to 5,000 snapshots, then step directly to $179/mo Starter ($2,148/yr) or $399/mo Standard ($4,788/yr).",
+        "Zeplin project cliff: Teams with 1 active project can use Free ($0) or Basic ($13.75/mo flat, $165/yr). Moving up to 50 projects switches pricing to Advanced per seat ($12/seat/mo annual, $14/mo monthly rate card)."
+      ]
+    },
+    {
+      "heading": "4. Team Budget Scenarios: 10-Person vs 25-Person Spend",
+      "paragraphs": [
+        "Per-seat charges compound quickly as headcount grows, whereas flat tiers remain predictable until you cross a plan cap (such as snapshot counts, project counts, or enterprise governance requirements). The table below derives annual USD totals strictly from the verified 2026 rate cards above.",
+        "Figures labeled flat assume one workspace remains inside the listed plan limits. Confirm custom quotes with each vendor before scaling beyond published tier caps."
+      ],
+      "table": {
+        "headers": [
+          "Line Item",
+          "Billing Basis",
+          "10-Person Team (Annual USD)",
+          "25-Person Team (Annual USD)",
+          "Monthly Billing Note"
+        ],
+        "rows": [
+          [
+            "Uizard Pro (annual)",
+            "per_designer ($12/creator/mo)",
+            "$1,440/yr",
+            "$3,600/yr",
+            "Monthly rate $19/creator/mo ($2,280/yr for 10; $5,700/yr for 25)"
+          ],
+          [
+            "Uizard Business",
+            "per_designer ($39/creator/mo)",
+            "$4,680/yr",
+            "$11,700/yr",
+            "Based on verified $39/creator/mo tier note"
+          ],
+          [
+            "FlowMapp Team (annual)",
+            "flat_tier ($19.25/mo)",
+            "$231/yr (1 workspace)",
+            "Verify tier cap",
+            "Monthly Team rate is $35/mo ($420/yr)"
+          ],
+          [
+            "FlowMapp Agency (annual)",
+            "flat_tier ($54.45/mo)",
+            "$653.40/yr (1 workspace)",
+            "$653.40/yr (1 workspace)",
+            "Monthly Agency rate is $99/mo ($1,188/yr); verify seat limits"
+          ],
+          [
+            "Octopus.do Pro / Higher tier",
+            "flat_tier ($84/yr or $168/yr)",
+            "$84/yr or $168/yr",
+            "$84/yr or $168/yr",
+            "Annualized tiers are $7/mo and $14/mo; monthly rate card lists $8/mo"
+          ],
+          [
+            "zeroheight Starter",
+            "flat_tier ($49/mo)",
+            "$588/yr",
+            "$588/yr",
+            "Same $49/mo modeled annual and monthly rate"
+          ],
+          [
+            "Supernova Team",
+            "flat_tier ($199/mo)",
+            "$2,388/yr",
+            "$2,388/yr",
+            "Same $199/mo modeled annual and monthly rate"
+          ],
+          [
+            "Chromatic Starter / Standard",
+            "flat_tier ($179 or $399/mo)",
+            "$2,148/yr or $4,788/yr",
+            "$2,148/yr or $4,788/yr",
+            "Free tier covers 5,000 snapshots; usage above tier requires higher plan"
+          ],
+          [
+            "Zeplin Advanced (annual)",
+            "per_designer ($12/seat/mo)",
+            "$1,440/yr",
+            "$3,600/yr",
+            "Monthly rate card lists $14/seat/mo ($1,680/yr for 10; $4,200/yr for 25)"
+          ]
+        ]
+      },
+      "bullets": [
+        "Lean 10-person wireframing + docs stack: FlowMapp Team ($231/yr annual) + zeroheight Starter ($588/yr) totals $819/yr before optional visual testing.",
+        "Full design-system operations stack (10 seats): Uizard Pro ($1,440/yr) + Supernova Team ($2,388/yr) + Chromatic Starter ($2,148/yr) + Zeplin Advanced ($1,440/yr) totals $7,416/yr.",
+        "At 25 seats on the same stack, only per-seat tools expand: Uizard Pro ($3,600/yr) + Zeplin Advanced ($3,600/yr) add $4,320/yr even if flat tiers remain inside their plan caps."
+      ]
+    },
+    {
+      "heading": "5. Clean-SPDX Open-Source Alternatives & Hybrid Stacks",
+      "paragraphs": [
+        "Four active, non-archived open-source repositories in the FrameTrogon catalog carry clean SPDX licenses and directly cover wireframing or design-system engineering tasks. All four show active repository pushes in December 2026.",
+        "Open-source licensing removes subscription fees, not engineering effort. Teams should budget setup, CI integration, upgrade maintenance, and hosting costs when comparing against hosted flat tiers."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Category",
+          "SPDX License",
+          "GitHub Stars",
+          "Last Pushed",
+          "Practical Role vs Paid Tools"
+        ],
+        "rows": [
+          [
+            "storybookjs/storybook",
+            "design-systems",
+            "MIT",
+            "92,094",
+            "2026-12-24",
+            "Component workshop and live UI docs; pairs directly with Chromatic visual testing"
+          ],
+          [
+            "style-dictionary/style-dictionary",
+            "design-systems",
+            "Apache-2.0",
+            "4,957",
+            "2026-12-16",
+            "Multi-platform design token compiler; covers transformation steps often bundled inside Supernova"
+          ],
+          [
+            "tokens-studio/figma-plugin",
+            "design-systems",
+            "MIT",
+            "1,640",
+            "2026-12-24",
+            "Token management plugin feeding version-controlled JSON into Style Dictionary or docs hubs"
+          ],
+          [
+            "clientIO/joint",
+            "wireframing",
+            "MPL-2.0",
+            "5,410",
+            "2026-12-22",
+            "Diagram and interactive node-canvas library for custom internal wireframing or flow tools"
+          ]
+        ]
+      },
+      "bullets": [
+        "Token automation without $199/mo: Pairing tokens-studio/figma-plugin (MIT) with style-dictionary/style-dictionary (Apache-2.0) builds a repeatable token export process using existing Git repositories.",
+        "Documentation + testing hybrid: Teams often run storybookjs/storybook (MIT) self-hosted for engineers, stay on Chromatic Free (5,000 snapshots) until PR volume climbs, and add zeroheight Starter ($49/mo) only when non-engineers need editorial docs.",
+        "Custom flow tooling: clientIO/joint (MPL-2.0) uses file-level copyleft rather than permissive MIT/Apache-2.0; confirm modification rules with legal counsel before shipping customized builds."
+      ]
+    },
+    {
+      "heading": "6. Five-Point Procurement Checklist Before Buying",
+      "paragraphs": [
+        "Before approving an annual order form in wireframing or design systems, run these five practical checks across finance, design operations, and engineering."
+      ],
+      "bullets": [
+        "Audit active seats separately from viewers: Only pay per-creator or per-seat rates on Uizard ($12/$39) and Zeplin Advanced ($12 annual / $14 monthly) for contributors who genuinely edit or manage assigned projects.",
+        "Test free-tier caps with real usage: Measure weekly Chromatic snapshots against the 5,000-snapshot free allowance and count active Zeplin projects (1 vs 50) before upgrading early.",
+        "Lock annual discounts only after a 30-day pilot: Monthly billing on FlowMapp ($15 / $35 / $99) and Uizard Pro ($19) protects cash while you validate adoption; switch to annual ($8.25 / $19.25 / $54.45 and $12) once daily usage sticks.",
+        "Plan for quote-only escalations: Because 125 of 166 tracked platforms use custom quotes, request written renewal caps and enterprise security add-on pricing before standardizing company-wide.",
+        "Document open-source maintenance budgets: When substituting storybookjs/storybook, style-dictionary/style-dictionary, tokens-studio/figma-plugin, or clientIO/joint, assign an internal owner for upgrades and verify SPDX obligations with counsel."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which modeled wireframing tool has the lowest annual entry price in 2026?",
+      "a": "Octopus.do starts at $84/yr ($7/mo annualized, $8/mo on the monthly rate card) with a second tier at $168/yr ($14/mo). FlowMapp offers a $0 free tier and Pro at $8.25/mo annual ($15 monthly). Both are flat tiers, whereas Uizard charges per creator starting at $12/mo annual ($19 monthly) or $39/creator/mo on Business."
+    },
+    {
+      "q": "When does Zeplin jump from flat pricing to per-seat billing?",
+      "a": "Zeplin provides Free ($0) and Basic ($13.75/mo flat) for 1 project. Teams needing up to 50 projects move to Advanced at $12/seat/mo billed annually ($14/mo on the monthly rate card)."
+    },
+    {
+      "q": "How do zeroheight, Supernova, and Chromatic differ in verified starting prices?",
+      "a": "zeroheight offers Free ($0) and Starter from $49/mo for documentation hubs. Chromatic offers Free ($0 up to 5,000 snapshots), Starter at $179/mo, and Standard at $399/mo for visual testing. Supernova is commercial-only starting at $199/mo for its Team design-system and token automation workspace."
+    },
+    {
+      "q": "Can open-source tools replace paid design-system platforms completely?",
+      "a": "For engineering-led teams, storybookjs/storybook (MIT, 92,094 stars), style-dictionary/style-dictionary (Apache-2.0, 4,957 stars), and tokens-studio/figma-plugin (MIT, 1,640 stars) cover component cataloging and token compilation at $0 license cost. You still incur hosting and maintenance effort, and non-technical writers may still prefer a hosted hub like zeroheight ($49/mo)."
+    },
+    {
+      "q": "Do these published rate cards include enterprise security or legal compliance sign-off?",
+      "a": "No. Figures reflect publicly verified 2026 USD starting tiers as of 2026-12-25 for informational planning only. They do not represent accessibility compliance certification, intellectual-property clearance, legal counsel, or structural engineering sign-off."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Uizard Pricing (Verified 2026-12-25)",
+      "url": "https://uizard.io/pricing/"
+    },
+    {
+      "label": "FlowMapp Pricing (Verified 2026-12-25)",
+      "url": "https://www.flowmapp.com/pricing"
+    },
+    {
+      "label": "Octopus.do Pricing (Verified 2026-12-25)",
+      "url": "https://octopus.do/pricing"
+    },
+    {
+      "label": "zeroheight Pricing (Verified 2026-12-25)",
+      "url": "https://zeroheight.com/pricing/"
+    },
+    {
+      "label": "Supernova Pricing (Verified 2026-12-25)",
+      "url": "https://www.supernova.io/pricing"
+    },
+    {
+      "label": "Chromatic Pricing (Verified 2026-12-25)",
+      "url": "https://www.chromatic.com/pricing"
+    },
+    {
+      "label": "Zeplin Pricing (Verified 2026-12-25)",
+      "url": "https://zeplin.io/pricing/"
+    },
+    {
+      "label": "storybookjs/storybook on GitHub",
+      "url": "https://github.com/storybookjs/storybook"
+    },
+    {
+      "label": "style-dictionary/style-dictionary on GitHub",
+      "url": "https://github.com/style-dictionary/style-dictionary"
+    },
+    {
+      "label": "tokens-studio/figma-plugin on GitHub",
+      "url": "https://github.com/tokens-studio/figma-plugin"
+    },
+    {
+      "label": "clientIO/joint on GitHub",
+      "url": "https://github.com/clientIO/joint"
+    }
+  ]
+}

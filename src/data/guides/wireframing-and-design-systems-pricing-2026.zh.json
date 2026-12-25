@@ -1,0 +1,350 @@
+{
+  "slug": "wireframing-and-design-systems-pricing-2026",
+  "title": "线框图与设计系统工具 2026 采购定价指南",
+  "subtitle": "汇总 Uizard、FlowMapp、Octopus.do、zeroheight、Supernova、Chromatic 与 Zeplin 的 2026 年美元公开定价，并对比 SPDX 清晰的开源替代方案。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "本文仅提供公开定价与 SPDX 许可证参考信息，不构成法律或许可证咨询意见、无障碍合规认证、知识产权审查结论或结构工程签字确认。正式采购前，请直接向各厂商核实实时价格、席位上限、快照额度与企业合同条款。",
+  "sections": [
+    {
+      "heading": "1. 整体概览与目录覆盖范围（2026）",
+      "paragraphs": [
+        "截至 2026-12-25，FrameTrogon 共收录 166 款设计、线框图、白板、绘图与设计系统平台。其中 41 款具备可测算的公开定价或已核验的活跃开源记录（10 款商业付费、12 款免费增值、19 个 SPDX 清晰的活跃开源仓库），其余 125 款需要联系厂商询价。",
+        "在全部 166 款产品中，wireframing（线框图）占 31 款，design-systems（设计系统）占 31 款。本指南整理这两类里全部 7 款公开美元定价产品的收费标准，并补充 4 个经常搭配或用于替代的开源仓库。"
+      ],
+      "bullets": [
+        "计费方式差异：Uizard 与 Zeplin Advanced 按创作者或席位收费；FlowMapp、Octopus.do、zeroheight、Supernova 与 Chromatic 采用工作区固定档位计费。",
+        "免费版入口：Uizard、FlowMapp、zeroheight、Chromatic（5,000 张快照）和 Zeplin（1 个项目）提供 $0 起步方案；Octopus.do 与 Supernova 仅提供付费方案。",
+        "开源组合空间：具备研发投入能力的团队，可结合 Storybook、Style Dictionary、Tokens Studio 或 JointJS 降低持续订阅费用。",
+        "询价触发点：当人数、项目数或快照量超过公开档位上限时，需为目录内 125 款询价类产品或企业定制合同预留商务沟通时间。"
+      ]
+    },
+    {
+      "heading": "2. 线框图与站点地图公开定价（2026 美元）",
+      "paragraphs": [
+        "2026 年的线框图与信息架构工具分成两种常见计费模式。Uizard 按创作者人数收取 AI 辅助线框图费用，而 FlowMapp 与 Octopus.do 按整个工作区的固定档位提供站点地图、用户流程与内容规划能力。",
+        "如果小团队或代理商里有多位成员偶尔查看或修改站点地图，固定档位通常比按人头叠加创作者席位更容易控制预算。"
+      ],
+      "table": {
+        "headers": [
+          "平台",
+          "模式",
+          "计费单位",
+          "参考起步方案",
+          "年付折算 / 月付（美元）",
+          "2026 年已核验档位说明"
+        ],
+        "rows": [
+          [
+            "Uizard",
+            "freemium",
+            "per_designer",
+            "Pro",
+            "$12 / $19 每创作者/月",
+            "Free $0；Pro 年付 $12/创作者/月（月付 $19）；Business $39/创作者/月"
+          ],
+          [
+            "FlowMapp",
+            "freemium",
+            "flat_tier",
+            "Pro",
+            "$8.25 / $15 每月",
+            "Free $0；Pro 年付 $8.25/月（月付 $15）；Team $19.25/$35；Agency $54.45/$99"
+          ],
+          [
+            "Octopus.do",
+            "commercial",
+            "flat_tier",
+            "Pro",
+            "$7 / $8 每月",
+            "可视化站点地图档位为 $84/年（$7/月）与 $168/年（$14/月）"
+          ]
+        ]
+      },
+      "bullets": [
+        "Uizard 年付差价：Pro 方案选择年付可从 $19/月降至 $12/月，每位创作者每月省 $7（每年省 $84）。",
+        "FlowMapp 档位差价：年付相比月付可把 Pro 从 $15 降至 $8.25/月（$99/年），Team 从 $35 降至 $19.25/月（$231/年），Agency 从 $99 降至 $54.45/月（$653.40/年）。",
+        "Octopus.do 清晰固定定价：提供 $84/年（$7/月）和 $168/年（$14/月）两个清晰档位，无需逐个统计轻度站点地图编辑人数。"
+      ]
+    },
+    {
+      "heading": "3. 设计系统、文档与视觉测试公开定价（2026 美元）",
+      "paragraphs": [
+        "设计系统的采购预算很少只花在单一产品上。文档中心（zeroheight）、设计变量自动转换工作区（Supernova）、视觉回归测试（Chromatic）与研发交付协作工具（Zeplin）分别承担相邻任务，团队往往组合使用。",
+        "这 4 款产品中有 3 款按固定档位收费，增加阅读者或普通协作者不会立刻抬高账单。Zeplin 则在 1 个项目时提供固定价 Basic，扩展到 50 个项目时转为按席位计费的 Advanced。"
+      ],
+      "table": {
+        "headers": [
+          "平台",
+          "模式",
+          "计费单位",
+          "参考起步方案",
+          "年付折算 / 月付（美元）",
+          "2026 年已核验档位说明"
+        ],
+        "rows": [
+          [
+            "zeroheight",
+            "freemium",
+            "flat_tier",
+            "Starter",
+            "$49 / $49 每月",
+            "Free $0；设计系统文档中心 Starter 方案 $49/月起"
+          ],
+          [
+            "Supernova",
+            "commercial",
+            "flat_tier",
+            "Team",
+            "$199 / $199 每月",
+            "设计系统与变量自动化工作区 $199/月起"
+          ],
+          [
+            "Chromatic",
+            "freemium",
+            "flat_tier",
+            "Starter",
+            "$179 / $179 每月",
+            "Free $0（5,000 张快照）；Starter $179/月；Standard $399/月"
+          ],
+          [
+            "Zeplin",
+            "freemium",
+            "per_designer",
+            "Advanced",
+            "$12 / $14 每席位/月",
+            "Free $0（1 个项目）；Basic 固定 $13.75/月（1 个项目）；Advanced 年付 $12/席位/月（50 个项目）"
+          ]
+        ]
+      },
+      "bullets": [
+        "zeroheight 起步门槛：超过 $0 免费版后，Starter 以 $49/月（$588/年）提供独立文档站点。",
+        "Supernova 自动化档位：Team 方案从 $199/月（$2,388/年）起，面向需要持续维护设计系统与设计变量自动化的团队。",
+        "Chromatic 快照阶梯：5,000 张快照以内维持 $0 免费使用；超出后直接升至 $179/月 Starter（$2,148/年）或 $399/月 Standard（$4,788/年）。",
+        "Zeplin 项目上限变化：仅维护 1 个活跃项目时可用 Free（$0）或 Basic 固定价（$13.75/月，年计 $165）；项目增至 50 个上限档位时改为按席位收费（年付 $12/席位/月，月付参考价 $14/席位/月）。"
+      ]
+    },
+    {
+      "heading": "4. 10 人与 25 人团队年度预算测算",
+      "paragraphs": [
+        "按人头计费的工具会随人数扩大迅速增加支出，而固定档位在未超出项目数、快照量或企业功能限制前保持稳定。下表年度美元金额全部按上表已核验单价直接计算。",
+        "标注固定档位的金额假设团队保持在单个工作区的公开上限之内；如果超出人数或额度限制，请先向厂商索取正式报价。"
+      ],
+      "table": {
+        "headers": [
+          "预算项",
+          "计费依据",
+          "10 人团队（年费美元）",
+          "25 人团队（年费美元）",
+          "月付对比说明"
+        ],
+        "rows": [
+          [
+            "Uizard Pro（年付）",
+            "per_designer（$12/创作者/月）",
+            "$1,440/年",
+            "$3,600/年",
+            "月付为 $19/创作者/月（10 人 $2,280/年，25 人 $5,700/年）"
+          ],
+          [
+            "Uizard Business",
+            "per_designer（$39/创作者/月）",
+            "$4,680/年",
+            "$11,700/年",
+            "按已核验的 $39/创作者/月档位估算"
+          ],
+          [
+            "FlowMapp Team（年付）",
+            "flat_tier（$19.25/月）",
+            "$231/年（单工作区）",
+            "需核实人数上限",
+            "月付 Team 为 $35/月（$420/年）"
+          ],
+          [
+            "FlowMapp Agency（年付）",
+            "flat_tier（$54.45/月）",
+            "$653.40/年（单工作区）",
+            "$653.40/年（单工作区）",
+            "月付 Agency 为 $99/月（$1,188/年）；采购前请核对席位限制"
+          ],
+          [
+            "Octopus.do 两档年付",
+            "flat_tier（$84/年或 $168/年）",
+            "$84/年 或 $168/年",
+            "$84/年 或 $168/年",
+            "折算为 $7/月 与 $14/月；月付参考单价为 $8/月"
+          ],
+          [
+            "zeroheight Starter",
+            "flat_tier（$49/月）",
+            "$588/年",
+            "$588/年",
+            "已核验年付折算与月付均为 $49/月"
+          ],
+          [
+            "Supernova Team",
+            "flat_tier（$199/月）",
+            "$2,388/年",
+            "$2,388/年",
+            "已核验年付折算与月付均为 $199/月"
+          ],
+          [
+            "Chromatic Starter / Standard",
+            "flat_tier（$179 或 $399/月）",
+            "$2,148/年 或 $4,788/年",
+            "$2,148/年 或 $4,788/年",
+            "免费版含 5,000 张快照；超出后需升级档位"
+          ],
+          [
+            "Zeplin Advanced（年付）",
+            "per_designer（$12/席位/月）",
+            "$1,440/年",
+            "$3,600/年",
+            "月付参考单价为 $14/席位/月（10 人 $1,680/年，25 人 $4,200/年）"
+          ]
+        ]
+      },
+      "bullets": [
+        "精简型 10 人组合：FlowMapp Team（年付 $231/年）加 zeroheight Starter（$588/年），合计 $819/年（未含视觉测试）。",
+        "完整设计系统运营组合（10 席位）：Uizard Pro（$1,440/年）加 Supernova Team（$2,388/年）、Chromatic Starter（$2,148/年）和 Zeplin Advanced（$1,440/年），合计 $7,416/年。",
+        "扩至 25 席位时：假设固定档位仍未超限，仅按席位工具上升——Uizard Pro（$3,600/年）加 Zeplin Advanced（$3,600/年）会多出 $4,320/年。"
+      ]
+    },
+    {
+      "heading": "5. SPDX 清晰的开源替代与混合方案",
+      "paragraphs": [
+        "FrameTrogon 目录中共有 4 个非归档、SPDX 许可证清晰的开源仓库直接服务于线框图或设计系统工程工作。这 4 个仓库在 2026 年 12 月均有代码更新记录。",
+        "开源许可证免除了软件订阅费，但不会免除工程维护投入。采购对比时，请把自建部署、持续集成配置、版本升级和服务器费用一并算入总成本。"
+      ],
+      "table": {
+        "headers": [
+          "仓库名称",
+          "所属分类",
+          "SPDX 许可证",
+          "GitHub 星标",
+          "最近更新日期",
+          "与付费工具的常见分工"
+        ],
+        "rows": [
+          [
+            "storybookjs/storybook",
+            "design-systems",
+            "MIT",
+            "92,094",
+            "2026-12-24",
+            "组件预览与在线交互文档，可与 Chromatic 视觉测试直接配合"
+          ],
+          [
+            "style-dictionary/style-dictionary",
+            "design-systems",
+            "Apache-2.0",
+            "4,957",
+            "2026-12-16",
+            "多端设计变量转换工具，可承担 Supernova 中常见的变量导出步骤"
+          ],
+          [
+            "tokens-studio/figma-plugin",
+            "design-systems",
+            "MIT",
+            "1,640",
+            "2026-12-24",
+            "设计变量管理插件，可将版本化 JSON 导出至 Style Dictionary 或文档站点"
+          ],
+          [
+            "clientIO/joint",
+            "wireframing",
+            "MPL-2.0",
+            "5,410",
+            "2026-12-22",
+            "交互式节点与图表绘制库，适合自研内部线框或流程编辑工具"
+          ]
+        ]
+      },
+      "bullets": [
+        "低成本设计变量处理：将 tokens-studio/figma-plugin（MIT）与 style-dictionary/style-dictionary（Apache-2.0）搭配现有 Git 仓库，可省下部分 $199/月起步的自动化订阅费。",
+        "文档与测试混合用法：工程团队可自建 storybookjs/storybook（MIT），在快照量未超 5,000 张前保留 Chromatic 免费版，等非研发成员需要图文文档时再采购 zeroheight Starter（$49/月）。",
+        "自研流程编辑提醒：clientIO/joint 采用文件级著作权弱传染的 MPL-2.0 许可证，而非宽松的 MIT 或 Apache-2.0；如需修改源码并公开分发，请先交由法务确认具体义务。"
+      ]
+    },
+    {
+      "heading": "6. 签约前 5 项核对清单",
+      "paragraphs": [
+        "在批准线框图或设计系统工具的年度订单前，建议财务、设计运营与研发共同核对以下 5 项内容。"
+      ],
+      "bullets": [
+        "区分编辑席位与只读成员：对 Uizard（$12/$39）和 Zeplin Advanced（年付 $12 / 月付 $14），只给真正需要编辑或管理指定项目的成员开通付费席位。",
+        "用真实用量测试免费上限：先统计每周 Chromatic 快照数是否超过 5,000 张免费额度，并确认 Zeplin 活跃项目是 1 个还是接近 50 个，再决定是否升级。",
+        "试用 30 天后再锁定年付：前期先按 FlowMapp（$15/$35/$99）或 Uizard Pro（$19）月付验证使用率，确认团队每天使用后再切到年付（$8.25/$19.25/$54.45 与 $12）。",
+        "提前确认询价升级条款：目录中 166 款平台有 125 款需要联系询价；全面采购前先索取书面续费上限与企业安全附加项报价。",
+        "为开源组件安排维护负责人：选用 storybookjs/storybook、style-dictionary/style-dictionary、tokens-studio/figma-plugin 或 clientIO/joint 时，请明确内部升级负责人并由法务确认许可证要求。"
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "2026 年已核验的线框图工具里，哪款年付起步价最低？",
+      "a": "Octopus.do 起步价为 $84/年（折算 $7/月，月付参考价 $8/月），高一档为 $168/年（$14/月）。FlowMapp 提供 $0 免费版，Pro 年付为 $8.25/月（月付 $15）。这两款都是固定档位；Uizard 按创作者计费，Pro 年付 $12/月（月付 $19），Business 为 $39/创作者/月。"
+    },
+    {
+      "q": "Zeplin 在什么情况下会从固定价变成按席位收费？",
+      "a": "管理 1 个项目时，Zeplin 提供 Free（$0）和 Basic 固定价（$13.75/月）。如果需要管理最多 50 个项目，则需切换至 Advanced 按席位收费，年付为 $12/席位/月（月付参考价 $14/席位/月）。"
+    },
+    {
+      "q": "zeroheight、Supernova 和 Chromatic 的已核验起步价各是多少？",
+      "a": "zeroheight 提供 Free（$0），文档中心 Starter 为 $49/月起。Chromatic 提供 Free（$0，含 5,000 张快照），Starter 为 $179/月，Standard 为 $399/月。Supernova 仅提供付费方案，设计系统与变量自动化工作区 Team 为 $199/月起。"
+    },
+    {
+      "q": "开源工具能完全替代付费设计系统平台吗？",
+      "a": "对以研发为主导的团队，storybookjs/storybook（MIT，92,094 星）、style-dictionary/style-dictionary（Apache-2.0，4,957 星）和 tokens-studio/figma-plugin（MIT，1,640 星）可在零许可费下覆盖组件目录与变量转换任务。但团队仍需承担部署和维护工时；非技术编辑人员也可能更习惯 zeroheight（$49/月）这类托管文档中心。"
+    },
+    {
+      "q": "这些公开价格是否包含企业安全或法律合规认证？",
+      "a": "不包含。文中数字为截至 2026-12-25 已核验的公开美元起步价，仅供预算参考，不代表无障碍合规认证、知识产权审查结论、法律意见或结构工程签字确认。"
+    }
+  ],
+  "sources": [
+    {
+      "label": "Uizard 官方定价（2026-12-25 核验）",
+      "url": "https://uizard.io/pricing/"
+    },
+    {
+      "label": "FlowMapp 官方定价（2026-12-25 核验）",
+      "url": "https://www.flowmapp.com/pricing"
+    },
+    {
+      "label": "Octopus.do 官方定价（2026-12-25 核验）",
+      "url": "https://octopus.do/pricing"
+    },
+    {
+      "label": "zeroheight 官方定价（2026-12-25 核验）",
+      "url": "https://zeroheight.com/pricing/"
+    },
+    {
+      "label": "Supernova 官方定价（2026-12-25 核验）",
+      "url": "https://www.supernova.io/pricing"
+    },
+    {
+      "label": "Chromatic 官方定价（2026-12-25 核验）",
+      "url": "https://www.chromatic.com/pricing"
+    },
+    {
+      "label": "Zeplin 官方定价（2026-12-25 核验）",
+      "url": "https://zeplin.io/pricing/"
+    },
+    {
+      "label": "storybookjs/storybook GitHub 仓库",
+      "url": "https://github.com/storybookjs/storybook"
+    },
+    {
+      "label": "style-dictionary/style-dictionary GitHub 仓库",
+      "url": "https://github.com/style-dictionary/style-dictionary"
+    },
+    {
+      "label": "tokens-studio/figma-plugin GitHub 仓库",
+      "url": "https://github.com/tokens-studio/figma-plugin"
+    },
+    {
+      "label": "clientIO/joint GitHub 仓库",
+      "url": "https://github.com/clientIO/joint"
+    }
+  ]
+}
