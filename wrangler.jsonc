@@ -24,7 +24,10 @@
     },
     "prod": {
       "name": "frame-trogon-dir",
-      "routes": [{ "pattern": "frametrogon.windseed.app/*", "zone_name": "windseed.app" }],
+      "routes": [
+        { "pattern": "frametrogon.windseed.app/*", "zone_name": "windseed.app" },
+        { "pattern": "frametrogon-dev.windseed.app/*", "zone_name": "windseed.app" }
+      ],
       "triggers": { "crons": ["23 19 * * *"] },
       "vars": {
         "SITE_STAGE": "prod",
